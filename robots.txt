@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /out/
+Disallow: /assets/devpulse/
+Disallow: /_redirects
+Disallow: /node_modules
+
+Sitemap: https://dineshbista.com.np/sitemap.xml
