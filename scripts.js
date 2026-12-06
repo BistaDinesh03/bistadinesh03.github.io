@@ -27,7 +27,7 @@ document.addEventListener('DOMContentLoaded', function() {
 document.addEventListener('DOMContentLoaded', function() {
   // Add focus outline for better accessibility
   const focusableElements = document.querySelectorAll(
-    'a[href]:not([disabled]), button:not([disabled]), input:not([disabled]), '
+    'a[href]:not([disabled]), button:not([disabled]), input:not([disabled]), ' +
     'select:not([disabled]), textarea:not([disabled])'
   );
 
@@ -81,9 +81,60 @@ document.addEventListener('DOMContentLoaded', function() {
     style.textContent = `
       * {
         transition-duration: 0.01ms !important;
-        animation-duration: 0.01ms !important !important;
+        animation-duration: 0.01ms !important;
       }
     `;
     document.head.appendChild(style);
   }
+});
+
+// ─── Primary navigation toggle ───────────────────────────────
+document.addEventListener('DOMContentLoaded', function() {
+  const toggle = document.querySelector('.nav-toggle');
+  const nav = document.getElementById('primary-nav');
+  if (!toggle || !nav) return;
+
+  const firstLink = nav.querySelector('a[href]');
+  const isOpen = () => toggle.getAttribute('aria-expanded') === 'true';
+
+  function openNav() {
+    nav.classList.add('open');
+    toggle.setAttribute('aria-expanded', 'true');
+    if (firstLink) firstLink.focus();
+  }
+
+  function closeNav(returnFocus) {
+    nav.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+    if (returnFocus) toggle.focus();
+  }
+
+  toggle.addEventListener('click', function() {
+    if (isOpen()) {
+      closeNav(false);
+    } else {
+      openNav();
+    }
+  });
+
+  // Close after choosing a destination
+  nav.querySelectorAll('a[href]').forEach(link => {
+    link.addEventListener('click', function() {
+      closeNav(false);
+    });
+  });
+
+  // Escape closes and returns focus to the toggle
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape' && isOpen()) {
+      closeNav(true);
+    }
+  });
+
+  // Click outside closes
+  document.addEventListener('click', function(e) {
+    if (isOpen() && !nav.contains(e.target) && !toggle.contains(e.target)) {
+      closeNav(false);
+    }
+  });
 });
