@@ -37,17 +37,16 @@
 
   <header class="site-header">
     <div class="container">
-      <a href="index.html" class="logo" aria-label="Dinesh Bista - Homepage">
+      <a href="index.html" class="logo" aria-label="DB - Dinesh Bista homepage">
         DB
       </a>
-      <nav class="main-nav" aria-label="Main navigation" role="navigation">
-        <a href="#nav-toggle" class="nav-toggle" aria-label="Open navigation menu">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-            <path d="M3 12h2M12 3v2M12 12h2M19 12h2"/>
-          </svg>
-          <span class="sr-only">Open menu</span>
-        </a>
-        <ul id="primary-nav" class="nav-links" role="list">
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+        <span class="nav-toggle__icon" aria-hidden="true">
+          <span class="nav-toggle__line"></span>
+        </span>
+      </button>
+      <nav id="primary-nav" class="main-nav" aria-label="Main navigation">
+        <ul class="nav-links">
           <li><a href="#home" class="nav-link">Home</a></li>
           <li><a href="#projects" class="nav-link">Projects</a></li>
           <li><a href="#skills" class="nav-link">Skills</a></li>
@@ -70,9 +69,6 @@
               <a href="#projects" class="btn btn-primary">Explore Projects</a>
               <a href="#contact" class="btn btn-secondary">Contact Me</a>
             </div>
-          </div>
-          <div class="hero-profile" aria-hidden="true">
-            <!-- Profile image handled via CSS background, no fake portrait -->
           </div>
         </div>
         <div class="hero-badges" aria-label="Credentials">
