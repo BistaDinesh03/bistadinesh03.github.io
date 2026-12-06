@@ -10,7 +10,7 @@
   --ivory: #fdf6ec;
   --mint-accent: #a8d5c7;
   --text-dark: #1e293b;
-  --text-muted: #64748b;
+  --text-muted: #63718a;
   --border-light: #e2e8f0;
   --radius: 8px;
 }
@@ -264,8 +264,8 @@ a:focus-visible { outline: 2px solid var(--forest-green); outline-offset: 3px; }
 }
 
 .badge.english {
-  background: rgba(168, 213, 199, 0.15);
-  color: var(--mint-accent);
+  background: var(--mint-accent);
+  color: var(--forest-green);
 }
 
 
@@ -679,14 +679,13 @@ a:focus-visible { outline: 2px solid var(--forest-green); outline-offset: 3px; }
     opacity: 0;
     visibility: hidden;
     transform: translateY(-8px);
-    transition: opacity 0.2s ease, transform 0.2s ease, visibility 0s linear 0.2s;
+    transition: opacity 0.2s ease, transform 0.2s ease;
     z-index: 90;
   }
   .main-nav.open {
     opacity: 1;
     visibility: visible;
     transform: translateY(0);
-    transition: opacity 0.2s ease, transform 0.2s ease, visibility 0s;
   }
   .nav-links { flex-direction: column; align-items: flex-start; gap: 1.25rem; width: 100%; }
   .nav-link { font-size: 1.1rem; }
