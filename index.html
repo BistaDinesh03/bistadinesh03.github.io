@@ -3,89 +3,198 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dinesh Bista - Japan-based Junior Full-Stack Developer</title>
-  <meta name="description" content="Dinesh Bista - Japan-based junior full-stack developer and IT student expected to graduate March 2028. Building real software with Python, FastAPI, TypeScript, and Node.js.">
+  <title>Dinesh Bista — Junior Software Developer & IT Student</title>
+  <meta name="description" content="Dinesh Bista — Japan-based junior software developer and IT student expected to graduate March 2028. Building real software with Python, FastAPI, JavaScript, and Node.js.">
   <meta name="keywords" content="Dinesh Bista, developer, portfolio, Japan, full-stack, Python, TypeScript, GitHub">
   <meta name="author" content="Dinesh Bista">
   
   <!-- Open Graph -->
-  <meta property="og:title" content="Dinesh Bista - Japan-based Junior Full-Stack Developer">
-  <meta property="og:description" content="Dinesh Bista - Japan-based junior full-stack developer and IT student expected to graduate March 2028. Building real software with Python, FastAPI, TypeScript, and Node.js.">
+  <meta property="og:title" content="Dinesh Bista — Junior Software Developer & IT Student">
+  <meta property="og:description" content="Dinesh Bista — Japan-based junior software developer and IT student expected to graduate March 2028. Building real software with Python, FastAPI, JavaScript, and Node.js.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://dineshbista.com.np">
-  <meta property="og:image" content="https://dineshbista.com.np/images/profile.jpg">
+  <meta property="og:image" content="https://dineshbista.com.np/profile.jpg">
   <meta property="og:locale" content="en">
   
   <!-- Twitter -->
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Dinesh Bista - Japan-based Junior Full-Stack Developer">
-  <meta name="twitter:description" content="Dinesh Bista - Japan-based junior full-stack developer and IT student expected to graduate March 2028.">
-  <meta name="twitter:image" content="https://dineshbista.com.np/images/profile.jpg">
+  <meta name="twitter:title" content="Dinesh Bista — Junior Software Developer & IT Student">
+  <meta name="twitter:description" content="Dinesh Bista — Japan-based junior software developer and IT student expected to graduate March 2028.">
+  <meta name="twitter:image" content="https://dineshbista.com.np/profile.jpg">
   
   <link rel="icon" type="image/x-icon" href="fevilogo.ico">
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Code+Pro:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;1,14..32,400;1,14..32,500;1,14..32,600&family=Merriweather:ital,opsz,wght@0,400..900,400;0,400..900,700;1,400..900,400&display=swap" rel="stylesheet">
   
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <!-- Skip link for keyboard navigation -->
-  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <a href="#main-content" class="skip-link">Skip to content</a>
 
   <header class="site-header">
     <div class="container">
-      <a href="index.html" class="logo" aria-label="Dinesh Bista - Portfolio">
-        <span class="logo-icon">DB</span>
-        <span class="logo-text">Dinesh Bista</span>
+      <a href="index.html" class="logo" aria-label="Dinesh Bista - Homepage">
+        DB
       </a>
-      <nav class="main-nav" aria-label="Main navigation">
-        <ul class="nav-links">
-          <li><a href="#about" class="nav-link">About</a></li>
+      <nav class="main-nav" aria-label="Main navigation" role="navigation">
+        <a href="#nav-toggle" class="nav-toggle" aria-label="Open navigation menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M3 12h2M12 3v2M12 12h2M19 12h2"/>
+          </svg>
+          <span class="sr-only">Open menu</span>
+        </a>
+        <ul id="primary-nav" class="nav-links" role="list">
+          <li><a href="#home" class="nav-link">Home</a></li>
           <li><a href="#projects" class="nav-link">Projects</a></li>
           <li><a href="#skills" class="nav-link">Skills</a></li>
-          <li><a href="#education" class="nav-link">Education</a></li>
-          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
           <li><a href="#contact" class="nav-link">Contact</a></li>
         </ul>
       </nav>
-      <a href="#contact" class="cta-button">Get in Touch</a>
     </div>
   </header>
 
   <main id="main-content">
-    <section class="hero-section">
+    <section id="home" class="hero-section" aria-labelledby="hero-name">
       <div class="container">
-        <div class="hero-content">
-          <h1 class="hero-title">Junior Full-Stack Developer</h1>
-          <p class="hero-subtitle">Based in Japan · Building real software · Expected Graduation: March 2028</p>
-          <div class="hero-highlights">
-            <div class="highlight">
-              <span class="highlight-number">22+</span>
-              <span class="highlight-label">Registered Users (Critique)</span>
+        <div class="hero-grid" aria-label="Hero section">
+          <div class="hero-content" id="hero-name">
+            <h1 class="hero-title">Dinesh Bista</h1>
+            <p class="hero-subtitle">Junior Software Developer · IT Student</p>
+            <p class="hero-text">Based in Japan. Building real software and shipping independent projects. Expected graduation: March 2028.</p>
+            <div class="hero-ctas">
+              <a href="#projects" class="btn btn-primary">Explore Projects</a>
+              <a href="#contact" class="btn btn-secondary">Contact Me</a>
             </div>
-            <div class="highlight">
-              <span class="highlight-number">35+</span>
-              <span class="highlight-label">VS Code Extension Installs (DevPulse)</span>
-            </div>
-            <div class="highlight">
-              <span class="highlight-number">25+</span>
-              <span class="highlight-label">PyPI Downloads (ForgeFix)</span>
-            </div>
+          </div>
+          <div class="hero-profile" aria-hidden="true">
+            <!-- Profile image handled via CSS background, no fake portrait -->
           </div>
         </div>
-        <aside class="hero-aside">
-          <div class="language-badge japanese" title="JLPT N3 passed December 2025">
-            <span class="language-icon">🇯🇵</span>
-            <span class="language-label">JLPT N3</span>
-          </div>
-          <div class="language-badge english" title="EF SET 61/100, CEFR C1">
-            <span class="language-icon">🇬🇧</span>
-            <span class="language-label">EF SET 61</span>
-          </div>
-        </aside>
+        <div class="hero-badges" aria-label="Credentials">
+          <div class="badge japanese" title="JLPT N3 passed December 2025">JLPT N3</div>
+          <div class="badge english" title="EF SET 61/100, CEFR C1">EF SET 61</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Selected Projects</h2>
+          <p class="section-intro">Real projects built to solve real problems — open source, automation, and web tools.</p>
+        </div>
+        <div class="projects-grid">
+          <!-- CRITIQUE - Featured project -->
+          <article class="project-card" aria-label="Critique project page">
+            <div class="project-image" style="background: #e8f4f0">
+              <!-- Using subtle background color; genuine screenshot would go via CSS background-image -->
+              <div class="project-image-shapes">
+                <span class="shape-icon">◽</span>
+                <span class="shape-icon">◼</span>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Critique</h3>
+              <p class="project-description">Human-feedback platform where builders share projects, ask one focused question, and receive feedback from people. Founder and independent developer.</p>
+              <div class="project-tech">Python, FastAPI, SQLAlchemy, PostgreSQL</div>
+              <div class="project-meta">
+                <span class="project-status">Active</span>
+              </div>
+            </div>
+            <footer class="project-footer">
+              <a href="https://critique.page" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-primary">Live →</a>
+              <a href="https://github.com/BistaDinesh03/critique" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-outline">GitHub →</a>
+            </footer>
+          </article>
+
+          <!-- KONNICHIWA TALK -->
+          <article class="project-card" aria-label="Konnichiwa Talk project page">
+            <div class="project-image" style="background: #e8f4fd">
+              <div class="project-image-shapes">
+                <span class="shape-icon">◽</span>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Konnichiwa Talk</h3>
+              <p class="project-description">Japanese-first cultural conversation platform connecting international fans with Japanese hosts. Founder and independent developer.</p>
+              <div class="project-tech">Next.js, TypeScript, Supabase, PostgreSQL</div>
+              <div class="project-meta">
+                <span class="project-status">Under development</span>
+              </div>
+            </div>
+            <footer class="project-footer">
+              <a href="https://konnichiwatalk.live" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-primary">Live →</a>
+              <a href="https://github.com/BistaDinesh03/konnichiwa-talk" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-outline">GitHub →</a>
+            </footer>
+          </article>
+
+          <!-- DEVPULSE TRACKER -->
+          <article class="project-card" aria-label="DevPulse Tracker project page">
+            <div class="project-image" style="background: #f0e8ff">
+              <div class="project-image-shapes">
+                <span class="shape-icon">◽</span>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">DevPulse Tracker</h3>
+              <p class="project-description">Local-first VS Code extension tracking coding time, streaks, goals, project insights and activity. No account, cloud sync or telemetry; works offline.</p>
+              <div class="project-tech">TypeScript, VS Code API</div>
+              <div class="project-meta">
+                <span class="project-status">35+ installs</span>
+              </div>
+            </div>
+            <footer class="project-footer">
+              <a href="https://marketplace.visualstudio.com/items?itemName=bistadev.devpulse-code" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-primary">Marketplace →</a>
+              <a href="https://github.com/BistaDinesh03/devpulse-tracker" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-outline">GitHub →</a>
+            </footer>
+          </article>
+
+          <!-- FORGEFIX -->
+          <article class="project-card" aria-label="ForgeFix project page">
+            <div class="project-image" style="background: #fdf0f0">
+              <div class="project-image-shapes">
+                <span class="shape-icon">◽</span>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">ForgeFix</h3>
+              <p class="project-description">Python CLI tool to inspect and prepare open-source repositories with health checks, setup assistance and repository configuration. Published on PyPI.</p>
+              <div class="project-tech">Python, Click, PyPI</div>
+              <div class="project-meta">
+                <span class="project-status">25+ downloads</span>
+              </div>
+            </div>
+            <footer class="project-footer">
+              <a href="https://pypi.org/project/forgefix/" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-primary">PyPI →</a>
+              <a href="https://github.com/BistaDinesh03/forgefix" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-outline">GitHub →</a>
+            </footer>
+          </article>
+
+          <!-- MERGEMIND -->
+          <article class="project-card" aria-label="Mergemind project page">
+            <div class="project-image" style="background: #f0f0f5">
+              <div class="project-image-shapes">
+                <span class="shape-icon">◽</span>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Mergemind</h3>
+              <p class="project-description">Tool helping beginner developers discover GitHub issues based on their skills. Not currently active and no live deployment.</p>
+              <div class="project-tech">Python, GitHub API</div>
+              <div class="project-meta">
+                <span class="project-status">Secondary</span>
+              </div>
+            </div>
+            <footer class="project-footer">
+              <a href="https://github.com/BistaDinesh03/mergemind" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-outline">GitHub →</a>
+            </footer>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -96,106 +205,8 @@
         </div>
         <div class="about-content">
           <p>I'm Dinesh Bista, a Japan-based IT student and independent product builder currently expected to graduate in March 2028. I create web applications and developer tools that solve real problems, with a focus on clean code and practical solutions.</p>
-          <p>I'm currently studying at ASO College of Business and Computer Science (麻生情報ビジネス専門学校) in the International IT Engineering course (国際ITエンジニア科). I've been based in Japan where I work part-time in a convenience store, which has given me insight into Japanese workplace culture, communication habits, and reliability in a customer-facing role.</p>
-          <p>As an independent developer, I've founded and maintained several open-source and commercial projects used by developers around the world. I believe in building software that works offline, respects user privacy, and solves actual problems rather than chasing trends.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="projects" class="projects-section">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Selected Projects</h2>
-        </div>
-        <div class="projects-grid">
-          <!-- Critique - Strongest Case Study -->
-          <article class="project-card" tabindex="0" role="button" aria-label="Critique - Human feedback platform" onclick="window.location='https://critique.page'" onkeypress="if(event.key==='Enter')window.location='https://critique.page'">
-            <div class="project-info">
-              <h3 class="project-title">Critique</h3>
-              <p class="project-description">Human-feedback platform where builders share projects, ask one focused question, and receive feedback from people. Founder and independent developer.</p>
-              <div class="project-meta">
-                <span class="project-tech">Python, FastAPI, SQLAlchemy, PostgreSQL</span>
-                <span class="project-status">Active</span>
-              </div>
-            </div>
-            <footer class="project-footer">
-              <small>
-                <a href="https://critique.page" target="_blank" rel="noopener noreferrer" class="project-link">Live →</a>
-                <a href="https://github.com/BistaDinesh03/critique" target="_blank" rel="noopener noreferrer" class="project-link">GitHub →</a>
-              </small>
-            </footer>
-          </article>
-
-          <!-- Konnichiwa Talk -->
-          <article class="project-card" tabindex="0" role="button" aria-label="Konnichiwa Talk - Japanese cultural conversation platform" onclick="window.location='https://konnichiwatalk.live'" onkeypress="if(event.key==='Enter')window.location='https://konnichiwatalk.live'">
-            <div class="project-info">
-              <h3 class="project-title">Konnichiwa Talk</h3>
-              <p class="project-description">Japanese-first cultural conversation platform connecting international fans with Japanese hosts. Founder and independent developer.</p>
-              <div class="project-meta">
-                <span class="project-tech">Next.js, TypeScript, Supabase, PostgreSQL</span>
-                <span class="project-status">Under development</span>
-              </div>
-            </div>
-            <footer class="project-footer">
-              <small>
-                <a href="https://konnichiwatalk.live" target="_blank" rel="noopener noreferrer" class="project-link">Live →</a>
-                <a href="https://github.com/BistaDinesh03/konnichiwa-talk" target="_blank" rel="noopener noreferrer" class="project-link">GitHub →</a>
-              </small>
-            </footer>
-          </article>
-
-          <!-- DevPulse Tracker -->
-          <article class="project-card" tabindex="0" role="button" aria-label="DevPulse Tracker - VS Code coding activity extension" onclick="window.location='https://marketplace.visualstudio.com/items?itemName=bistadev.devpulse-code'" onkeypress="if(event.key==='Enter')window.location='https://marketplace.visualstudio.com/items?itemName=bistadev.devpulse-code'">
-            <div class="project-info">
-              <h3 class="project-title">DevPulse Tracker</h3>
-              <p class="project-description">Local-first VS Code extension tracking coding time, streaks, goals, project insights and activity. No account, cloud sync or telemetry; works offline.</p>
-              <div class="project-meta">
-                <span class="project-tech">TypeScript, VS Code API</span>
-                <span class="project-status">35+ installs</span>
-              </div>
-            </div>
-            <footer class="project-footer">
-              <small>
-                <a href="https://marketplace.visualstudio.com/items?itemName=bistadev.devpulse-code" target="_blank" rel="noopener noreferrer" class="project-link">Marketplace →</a>
-                <a href="https://github.com/BistaDinesh03/devpulse-tracker" target="_blank" rel="noopener noreferrer" class="project-link">GitHub →</a>
-              </small>
-            </footer>
-          </article>
-
-          <!-- ForgeFix -->
-          <article class="project-card" tabindex="0" role="button" aria-label="ForgeFix - Python CLI tool for repository health checks" onclick="window.location='https://pypi.org/project/forgefix/'" onkeypress="if(event.key==='Enter')window.location='https://pypi.org/project/forgefix/'"">
-            <div class="project-info">
-              <h3 class="project-title">ForgeFix</h3>
-              <p class="project-description">Python CLI tool to inspect and prepare open-source repositories with health checks, setup assistance and repository configuration. Published on PyPI.</p>
-              <div class="project-meta">
-                <span class="project-tech">Python, Click, PyPI</span>
-                <span class="project-status">25+ downloads</span>
-              </div>
-            </div>
-            <footer class="project-footer">
-              <small>
-                <a href="https://pypi.org/project/forgefix/" target="_blank" rel="noopener noreferrer" class="project-link">PyPI →</a>
-                <a href="https://github.com/BistaDinesh03/forgefix" target="_blank" rel="noopener noreferrer" class="project-link">GitHub →</a>
-              </small>
-            </footer>
-          </article>
-
-          <!-- Mergemind -->
-          <article class="project-card" tabindex="0" role="button" aria-label="Mergemind - GitHub issue discovery tool for beginners" onclick="window.location='https://github.com/BistaDinesh03/mergemind'" onkeypress="if(event.key==='Enter')window.location='https://github.com/BistaDinesh03/mergemind'">
-            <div class="project-info">
-              <h3 class="project-title">Mergemind</h3>
-              <p class="project-description">Tool helping beginner developers discover GitHub issues based on skills. Not currently active and no live deployment.</p>
-              <div class="project-meta">
-                <span class="project-tech">Python, GitHub API</span>
-                <span class="project-status">Secondary</span>
-              </div>
-            </div>
-            <footer class="project-footer">
-              <small>
-                <a href="https://github.com/BistaDinesh03/mergemind" target="_blank" rel="noopener noreferrer" class="project-link">GitHub →</a>
-              </small>
-            </footer>
-          </article>
+          <p>I'm studying at ASO College of Business and Computer Science (麻生情報ビジネス専門学校) in the International IT Engineering course (国際ITエンジニア科). I've been based in Japan where I work part-time in a convenience store, which has given me insight into Japanese workplace culture, communication habits, and reliability in a customer-facing role.</p>
+          <p>As an independent developer, I've founded and maintained several open-source projects used by developers around the world. I believe in building software that works offline, respects user privacy, and solves actual problems rather than chasing trends.</p>
         </div>
       </div>
     </section>
@@ -212,7 +223,7 @@
               <li class="skill-item"><span class="skill-name">Python</span> <span class="skill-level">Practical use: FastAPI, SQLAlchemy, CLI tools</span></li>
               <li class="skill-item"><span class="skill-name">JavaScript</span> <span class="skill-level">Project-based, Node.js, React/Next.js, frontend interactivity</span></li>
               <li class="skill-item"><span class="skill-name">TypeScript</span> <span class="skill-level">Project experience and ongoing learning</span></li>
-              <li class="skill-item"><span class="skill-name">PHP</span> <span class="skill-badge">Basic familiarity</span></li>
+              <li class="skill-item"><span class="skill-name">PHP</span> <span class="skill-level">Basic familiarity</span></li>
               <li class="skill-item"><span class="skill-name">HTML</span> <span class="skill-level">Semantic markup and structure</span></li>
               <li class="skill-item"><span class="skill-name">CSS</span> <span class="skill-level">Styled components and responsive layouts</span></li>
             </ul>
