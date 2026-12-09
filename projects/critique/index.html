@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Critique Case Study · Dinesh Bista</title>
+  <meta name="description" content="Case study: Critique, an open-source human-feedback platform founded and maintained by Dinesh Bista. FastAPI, PostgreSQL, GitHub OAuth — architecture, decisions, testing, and verified results.">
+  <link rel="canonical" href="https://dineshbista.com.np/projects/critique/">
+  <link rel="alternate" hreflang="en" href="https://dineshbista.com.np/projects/critique/">
+  <link rel="alternate" hreflang="ja" href="https://dineshbista.com.np/ja/projects/critique/">
+  <link rel="alternate" hreflang="x-default" href="https://dineshbista.com.np/projects/critique/">
+  <meta property="og:title" content="Critique Case Study · Dinesh Bista">
+  <meta property="og:description" content="How I built and maintain Critique, an open-source platform for focused human feedback.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://dineshbista.com.np/projects/critique/">
+  <meta property="og:image" content="https://dineshbista.com.np/assets/images/projects/critique-homepage.webp">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:image" content="https://dineshbista.com.np/assets/images/projects/critique-homepage.webp">
+  <link rel="icon" type="image/x-icon" href="/fevilogo.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Merriweather:ital,opsz,wght@0,400..900,400;0,400..900,700;1,400..900,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <noscript>
+    <style>
+      .nav-toggle { display: none !important; }
+      .main-nav { position: static !important; width: auto !important; background: transparent !important; border: 0 !important; padding: 0 !important; box-shadow: none !important; opacity: 1 !important; visibility: visible !important; transform: none !important; }
+      .nav-links { flex-direction: row !important; flex-wrap: wrap !important; gap: 0.5rem 1.25rem !important; }
+      .nav-link { font-size: 0.95rem !important; }
+    </style>
+  </noscript>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="logo">Dinesh Bista</a>
+      <nav id="primary-nav" class="main-nav" aria-label="Main navigation">
+        <ul class="nav-links"><li><a href="/#work" class="nav-link">Work</a></li><li><a href="/#about" class="nav-link">About</a></li><li><a href="/#skills" class="nav-link">Skills</a></li><li><a href="/#education" class="nav-link">Education</a></li><li><a href="/#experience" class="nav-link">Experience</a></li><li><a href="/#contact" class="nav-link">Contact</a></li></ul>
+      </nav>
+      <div class="header-tools">
+        <div class="lang-switch" aria-label="Language">
+          <a href="/projects/critique/" hreflang="en" aria-current="page">EN</a><span class="lang-sep" aria-hidden="true">|</span><a href="/ja/projects/critique/" hreflang="ja">JA</a>
+        </div>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+          <span class="nav-toggle__icon" aria-hidden="true"><span class="nav-toggle__line"></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="case-hero" aria-labelledby="case-title">
+      <div class="container">
+        <a class="back-link" href="/#work">← All projects</a>
+        <p class="eyebrow">Case study</p>
+        <h1 id="case-title" class="case-title">Critique</h1>
+        <p class="case-summary">An open-source platform where builders share something they made, ask one focused question, and get feedback from people — not polite “looks good” comments, and not AI-generated replies.</p>
+        <dl class="case-meta">
+          <div><dt>My role</dt><dd>Founder · developer · maintainer</dd></div>
+          <div><dt>Status</dt><dd>Live · early-stage, maintained</dd></div>
+          <div><dt>Stack</dt><dd>FastAPI · SQLAlchemy · PostgreSQL</dd></div>
+          <div><dt>Links</dt><dd><a href="https://critique.page" target="_blank" rel="noopener noreferrer">critique.page ↗</a> · <a href="https://github.com/BistaDinesh03/critique" target="_blank" rel="noopener noreferrer">GitHub ↗</a></dd></div>
+        </dl>
+      </div>
+    </section>
+    <div class="container case-main">
+<section class="case-section" aria-labelledby="cs-problem">
+        <h2 id="cs-problem">The problem</h2>
+        <p>Makers usually ask “what do you think?” and get “looks good.” That is kind, but it tells them nothing: did a stranger understand the project in ten seconds? Would they use it? What would they change first? I built Critique to make feedback specific and comparable instead of vague.</p>
+        <figure class="shot">
+          <img src="/assets/images/projects/critique-discover.webp" width="1440" height="900" alt="Critique Discover feed with real projects, each showing the maker's single question and response count" loading="lazy">
+          <figcaption>The live Discover feed (critique.page/discover, captured 10 Dec 2026): every project carries exactly one question.</figcaption>
+        </figure>
+      </section>
+<section class="case-section" aria-labelledby="cs-built">
+        <h2 id="cs-built">What I built</h2>
+        <p>I founded Critique and develop it independently; other developers contribute through public pull requests, and I review and maintain the result. The core loop is deliberately small:</p>
+        <ul>
+          <li><strong>Submit</strong> a project with one focused question.</li>
+          <li><strong>Answer</strong> two fixed ratings — is it clear? would you use it? — plus an optional written suggestion.</li>
+          <li><strong>Read results</strong> as counts and distribution bars, with small-sample context so three responses are never dressed up as a trend.</li>
+        </ul>
+        <p>Supporting features include a searchable public Discover feed, owner-only CSV export of written suggestions, My Projects management, share actions, an embeddable live SVG badge showing each project's response count, and GitHub OAuth plus passwordless email sign-in via Resend.</p>
+      </section>
+<section class="case-section" aria-labelledby="cs-arch">
+        <h2 id="cs-arch">Architecture</h2>
+        <p>A single FastAPI service serves the pages and exposes a JSON API under <code>/api/*</code>. Routes, validation, authentication, and rate limiting live in <code>backend/app/</code>; the frontend is plain HTML, CSS, and JavaScript with no build step. Development uses SQLite; production uses PostgreSQL (Neon) behind a Render web service, with guarded additive migrations managed in code.</p>
+        <figure class="shot">
+          <img src="/assets/images/projects/critique-mobile.webp" width="390" height="844" alt="Critique homepage on a mobile phone showing the same headline and counters" loading="lazy" style="max-width:360px">
+          <figcaption>The same live homepage at mobile width (390px, captured 10 Dec 2026).</figcaption>
+        </figure>
+      </section>
+<section class="case-section" aria-labelledby="cs-decisions">
+        <h2 id="cs-decisions">Technical decisions</h2>
+        <ul>
+          <li><strong>One project, one question.</strong> Constraining the question keeps answers comparable and forces makers to think about what they actually need to learn.</li>
+          <li><strong>Written feedback stays private.</strong> Aggregate ratings are public; the written suggestion is returned only to the project owner. Honest criticism is safer when it is not performed in public.</li>
+          <li><strong>No AI responses.</strong> The product promise is human feedback only.</li>
+          <li><strong>Security basics done properly:</strong> HttpOnly, SameSite=Lax session cookies (Secure in production), CSRF double-submit tokens on state-changing requests, rate limiting, and secrets only via environment variables.</li>
+          <li><strong>Privacy-conscious analytics:</strong> allowlisted events only, no raw IP addresses, no feedback text, no third-party trackers.</li>
+        </ul>
+      </section>
+<section class="case-section" aria-labelledby="cs-challenges">
+        <h2 id="cs-challenges">Challenges</h2>
+        <p>The hardest parts were not features but behaviour: making sure feedback submissions fail safely and diagnosably (the repo documents how submissions can end and how to diagnose them), notifying makers by email without ever putting feedback text or reviewer details into a message, and keeping the codebase welcoming to first-time contributors — the repository ships first-contribution guides in four languages and curated “good first issue” lists that must be re-verified before anyone claims them.</p>
+      </section>
+<section class="case-section" aria-labelledby="cs-testing">
+        <h2 id="cs-testing">Testing</h2>
+        <p>The Pytest suite covers API behaviour, security rules, privacy (written suggestions visible only to owners), authentication, SEO, analytics validation, and frontend rendering through a Node-based harness when Node is available. CI runs the same suite on GitHub Actions.</p>
+      </section>
+<section class="case-section" aria-labelledby="cs-results">
+        <h2 id="cs-results">Results — verified 10 December 2026</h2>
+        <dl class="facts">
+          <div class="fact-row"><dt>Members</dt><dd>23 — counter displayed on the live homepage.</dd></div>
+          <div class="fact-row"><dt>Public projects</dt><dd>24 — <code>total</code> from the public <code>/api/projects/</code> endpoint.</dd></div>
+          <div class="fact-row"><dt>Feedback responses</dt><dd>83 — sum of public <code>response_count</code> across all listed projects.</dd></div>
+          <div class="fact-row"><dt>GitHub repository</dt><dd>66 contributors · 75 forks · 19 stars (GitHub API). Contributors are community members who submitted pull requests — not a team I manage.</dd></div>
+        </dl>
+      </section>
+<section class="case-section" aria-labelledby="cs-lessons">
+        <h2 id="cs-lessons">Lessons learned</h2>
+        <p>Critique taught me that product design is mostly subtraction: one question, two ratings, one optional note. It also taught me maintainer skills — reviewing outside contributions, writing contribution guides, and being honest in public about early-stage roughness (“expect rough edges” is in the README, deliberately).</p>
+      </section>
+<section class="case-section" aria-labelledby="cs-status">
+        <h2 id="cs-status">Current status</h2>
+        <p>Live and maintained as an early-stage open-source project under the MIT License. The core feedback loop works end to end; rough edges remain, and issues and small pull requests are welcome.</p>
+        <nav class="case-nav" aria-label="Case study navigation">
+          <a class="text-link" href="/projects/konnichiwa-talk/">Next: Konnichiwa Talk →</a>
+          <a class="text-link" href="/#work">← All projects</a>
+        </nav>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-line">© 2026 Dinesh Bista · <a href="/">dineshbista.com.np</a></p>
+    </div>
+  </footer>
+  <script src="/scripts.js"></script>
+</body>
+</html>
