@@ -63,8 +63,10 @@ a:hover { color: var(--accent); }
 
 a:focus-visible,
 button:focus-visible {
-  outline: 3px solid var(--accent);
-  outline-offset: 3px;
+  /* !important so the design-system outline wins over the legacy
+     inline outline applied by scripts.js on focus (keeps 3px vermilion). */
+  outline: 3px solid var(--accent) !important;
+  outline-offset: 3px !important;
 }
 
 ::selection { background: var(--ink); color: var(--paper); }
@@ -100,7 +102,7 @@ button:focus-visible {
   width: auto;
   height: auto;
   background: var(--paper);
-  border: 2px solid var(--ink);
+  border: 2px solid var(--ink) !important;
   color: var(--ink);
   padding: 12px 16px;
   z-index: 200;
