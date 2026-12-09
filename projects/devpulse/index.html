@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevPulse Tracker Case Study · Dinesh Bista</title>
+  <meta name="description" content="Case study: DevPulse Tracker, a local-first VS Code extension for coding activity tracking. TypeScript, zero runtime dependencies, no telemetry — published on the VS Code Marketplace.">
+  <link rel="canonical" href="https://dineshbista.com.np/projects/devpulse/">
+  <link rel="alternate" hreflang="en" href="https://dineshbista.com.np/projects/devpulse/">
+  <link rel="alternate" hreflang="ja" href="https://dineshbista.com.np/ja/projects/devpulse/">
+  <link rel="alternate" hreflang="x-default" href="https://dineshbista.com.np/projects/devpulse/">
+  <meta property="og:title" content="DevPulse Tracker Case Study · Dinesh Bista">
+  <meta property="og:description" content="A local-first, privacy-first VS Code coding tracker published on the Marketplace.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://dineshbista.com.np/projects/devpulse/">
+  <meta property="og:image" content="https://dineshbista.com.np/assets/images/projects/devpulse-dashboard.webp">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:image" content="https://dineshbista.com.np/assets/images/projects/devpulse-dashboard.webp">
+  <link rel="icon" type="image/x-icon" href="/fevilogo.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Merriweather:ital,opsz,wght@0,400..900,400;0,400..900,700;1,400..900,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <noscript>
+    <style>
+      .nav-toggle { display: none !important; }
+      .main-nav { position: static !important; width: auto !important; background: transparent !important; border: 0 !important; padding: 0 !important; box-shadow: none !important; opacity: 1 !important; visibility: visible !important; transform: none !important; }
+      .nav-links { flex-direction: row !important; flex-wrap: wrap !important; gap: 0.5rem 1.25rem !important; }
+      .nav-link { font-size: 0.95rem !important; }
+    </style>
+  </noscript>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="logo">Dinesh Bista</a>
+      <nav id="primary-nav" class="main-nav" aria-label="Main navigation">
+        <ul class="nav-links"><li><a href="/#work" class="nav-link">Work</a></li><li><a href="/#about" class="nav-link">About</a></li><li><a href="/#skills" class="nav-link">Skills</a></li><li><a href="/#education" class="nav-link">Education</a></li><li><a href="/#experience" class="nav-link">Experience</a></li><li><a href="/#contact" class="nav-link">Contact</a></li></ul>
+      </nav>
+      <div class="header-tools">
+        <div class="lang-switch" aria-label="Language">
+          <a href="/projects/devpulse/" hreflang="en" aria-current="page">EN</a><span class="lang-sep" aria-hidden="true">|</span><a href="/ja/projects/devpulse/" hreflang="ja">JA</a>
+        </div>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+          <span class="nav-toggle__icon" aria-hidden="true"><span class="nav-toggle__line"></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="case-hero" aria-labelledby="case-title">
+      <div class="container">
+        <a class="back-link" href="/#work">← All projects</a>
+        <p class="eyebrow">Case study</p>
+        <h1 id="case-title" class="case-title">DevPulse Tracker</h1>
+        <p class="case-summary">A VS Code extension that turns editing activity into clear personal analytics — coding time, streaks, goals, projects, and Git activity — while keeping every byte on the developer's own machine.</p>
+        <dl class="case-meta">
+          <div><dt>My role</dt><dd>Design · development · publishing</dd></div>
+          <div><dt>Status</dt><dd>Published on VS Code Marketplace</dd></div>
+          <div><dt>Stack</dt><dd>TypeScript · VS Code API</dd></div>
+          <div><dt>Links</dt><dd><a href="https://marketplace.visualstudio.com/items?itemName=bistadev.devpulse-code" target="_blank" rel="noopener noreferrer">Marketplace ↗</a> · <a href="https://github.com/BistaDinesh03/devpulse-tracker" target="_blank" rel="noopener noreferrer">GitHub ↗</a></dd></div>
+        </dl>
+      </div>
+    </section>
+    <div class="container case-main">
+<section class="case-section" aria-labelledby="cs-problem">
+        <h2 id="cs-problem">The problem</h2>
+        <p>Developers like to understand their own habits — how much deep work they do, whether streaks survive busy weeks — but most coding-time trackers ask for an account and upload the data. DevPulse starts from the opposite assumption: your data never needs to leave your machine.</p>
+        <figure class="shot">
+          <img src="/assets/images/projects/devpulse-dashboard.webp" width="1600" height="671" alt="DevPulse dashboard: today's coding time, current streak, deep work, and goal progress" loading="lazy">
+          <figcaption>DevPulse dashboard (screenshot from the project repository). The figures shown are the author's own local usage, already published in the repo — not a claim about anyone else's activity.</figcaption>
+        </figure>
+      </section>
+<section class="case-section" aria-labelledby="cs-built">
+        <h2 id="cs-built">What I built</h2>
+        <ul>
+          <li>Automatic background coding-time tracking with daily, weekly, and monthly goals.</li>
+          <li>Current/best streaks, a six-month activity heatmap, and a weekly bar chart.</li>
+          <li>Per-project breakdowns (hours, days active, files, top languages) across every workspace.</li>
+          <li>Git activity: commits today/week/month/all-time, current branch, recent messages.</li>
+          <li>Weekly Insights plus a “Developer Wrapped” summary, and share cards in four templates.</li>
+          <li>Full JSON export of local data, any time.</li>
+        </ul>
+      </section>
+<section class="case-section" aria-labelledby="cs-arch">
+        <h2 id="cs-arch">Architecture</h2>
+        <p>A TypeScript extension (`src/extension.ts` with a small Git utility module) built directly on the VS Code API. It has <strong>zero runtime dependencies</strong> — the only devDependencies are TypeScript and the VS Code/Node type packages. Data is stored locally as files on disk; inspecting the extension source shows no network calls at all, which makes the privacy story verifiable rather than a promise.</p>
+      </section>
+<section class="case-section" aria-labelledby="cs-decisions">
+        <h2 id="cs-decisions">Technical decisions</h2>
+        <ul>
+          <li><strong>Local-first as the architecture, not a setting.</strong> No account, no sync, no telemetry — so offline use and privacy come from the design, not from a toggle.</li>
+          <li><strong>Zero runtime dependencies.</strong> Less supply-chain risk and a smaller install; everything the extension needs comes from VS Code itself.</li>
+          <li><strong>Commands as the interface.</strong> Dashboard, Wrapped, share card, and export are VS Code commands, discoverable from the Command Palette.</li>
+        </ul>
+      </section>
+<section class="case-section" aria-labelledby="cs-challenges">
+        <h2 id="cs-challenges">Challenges</h2>
+        <p>Deriving meaningful “coding time” purely from local editor events — without a server to reconcile sessions — and summarising Git activity per workspace. Both pushed me to keep aggregation code simple, local, and inspectable.</p>
+      </section>
+<section class="case-section" aria-labelledby="cs-testing">
+        <h2 id="cs-testing">Testing and verification</h2>
+        <p>The repo builds with the TypeScript compiler (<code>compile</code> / <code>package</code> / <code>publish</code> scripts) and the packaged extension is verified by using it and by its Marketplace listing. I am deliberately not claiming an automated test suite here — there isn't one yet; the honest improvement path is unit tests around the aggregation logic.</p>
+      </section>
+<section class="case-section" aria-labelledby="cs-results">
+        <h2 id="cs-results">Results — verified 10 December 2026</h2>
+        <dl class="facts">
+          <div class="fact-row"><dt>Marketplace version</dt><dd>7.2.0 (listing and repository <code>package.json</code> agree).</dd></div>
+          <div class="fact-row"><dt>Installs</dt><dd>34 installs shown on the Marketplace listing. Installs are not active users, and no active-user figure is claimed.</dd></div>
+          <div class="fact-row"><dt>License</dt><dd>MIT.</dd></div>
+        </dl>
+        <figure class="shot" style="margin-top:24px">
+          <img src="/assets/images/projects/devpulse-marketplace.webp" width="1440" height="900" alt="VS Code Marketplace listing for DevPulse showing version 7.2.0 and 34 installs" loading="lazy">
+          <figcaption>The live Marketplace listing (captured 10 Dec 2026), showing the install count cited above.</figcaption>
+        </figure>
+      </section>
+<section class="case-section" aria-labelledby="cs-lessons">
+        <h2 id="cs-lessons">Lessons learned</h2>
+        <p>Constraints are design material: “works offline, on the user's disk, with no dependencies” made every feature decision easier to justify. Shipping to the Marketplace also taught me the unglamorous essentials — packaging, versioning, listing copy, and screenshots that must match the real product.</p>
+        <nav class="case-nav" aria-label="Case study navigation">
+          <a class="text-link" href="/projects/forgefix/">Next: ForgeFix →</a>
+          <a class="text-link" href="/projects/konnichiwa-talk/">← Konnichiwa Talk</a>
+        </nav>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-line">© 2026 Dinesh Bista · <a href="/">dineshbista.com.np</a></p>
+    </div>
+  </footer>
+  <script src="/scripts.js"></script>
+</body>
+</html>

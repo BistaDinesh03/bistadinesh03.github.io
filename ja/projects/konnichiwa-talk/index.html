@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Konnichiwa Talk ケーススタディ｜ディネシュ・ビスタ</title>
+  <meta name="description" content="ケーススタディ：Next.js、TypeScript、Supabase で開発中の日本語中心の文化交流プラットフォーム「Konnichiwa Talk」。アーキテクチャとセキュリティの考え方、開発の現状を紹介します。">
+  <link rel="canonical" href="https://dineshbista.com.np/ja/projects/konnichiwa-talk/">
+  <link rel="alternate" hreflang="en" href="https://dineshbista.com.np/projects/konnichiwa-talk/">
+  <link rel="alternate" hreflang="ja" href="https://dineshbista.com.np/ja/projects/konnichiwa-talk/">
+  <link rel="alternate" hreflang="x-default" href="https://dineshbista.com.np/projects/konnichiwa-talk/">
+  <meta property="og:title" content="Konnichiwa Talk ケーススタディ｜ディネシュ・ビスタ">
+  <meta property="og:description" content="日本語中心の文化交流プラットフォーム。Next.js と Supabase、行レベルセキュリティ、そして有料機能をあえて後回しにした判断について。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://dineshbista.com.np/ja/projects/konnichiwa-talk/">
+  <meta property="og:image" content="https://dineshbista.com.np/assets/images/projects/konnichiwa-talk-homepage.webp">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:image" content="https://dineshbista.com.np/assets/images/projects/konnichiwa-talk-homepage.webp">
+  <link rel="icon" type="image/x-icon" href="/fevilogo.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Merriweather:ital,opsz,wght@0,400..900,400;0,400..900,700;1,400..900,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">本文へスキップ</a>
+  <noscript>
+    <style>
+      .nav-toggle { display: none !important; }
+      .main-nav { position: static !important; width: auto !important; background: transparent !important; border: 0 !important; padding: 0 !important; box-shadow: none !important; opacity: 1 !important; visibility: visible !important; transform: none !important; }
+      .nav-links { flex-direction: row !important; flex-wrap: wrap !important; gap: 0.5rem 1.25rem !important; }
+      .nav-link { font-size: 0.95rem !important; }
+    </style>
+  </noscript>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/ja/" class="logo">Dinesh Bista</a>
+      <nav id="primary-nav" class="main-nav" aria-label="メインナビゲーション">
+        <ul class="nav-links"><li><a href="/ja/#work" class="nav-link">制作実績</a></li><li><a href="/ja/#about" class="nav-link">私について</a></li><li><a href="/ja/#skills" class="nav-link">技術スキル</a></li><li><a href="/ja/#education" class="nav-link">学歴</a></li><li><a href="/ja/#experience" class="nav-link">職歴</a></li><li><a href="/ja/#contact" class="nav-link">お問い合わせ</a></li></ul>
+      </nav>
+      <div class="header-tools">
+        <div class="lang-switch" aria-label="言語">
+          <a href="/projects/konnichiwa-talk/" hreflang="en">EN</a><span class="lang-sep" aria-hidden="true">|</span><a href="/ja/projects/konnichiwa-talk/" hreflang="ja" aria-current="page">JA</a>
+        </div>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="ナビゲーションを開閉">
+          <span class="nav-toggle__icon" aria-hidden="true"><span class="nav-toggle__line"></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="case-hero" aria-labelledby="case-title">
+      <div class="container">
+        <a class="back-link" href="/ja/#work">← 制作実績の一覧へ</a>
+        <p class="eyebrow">ケーススタディ</p>
+        <h1 id="case-title" class="case-title">Konnichiwa Talk</h1>
+        <p class="case-summary">海外のファンが日本のホストと、言語や文化について話せる日本語中心のプラットフォームです。メッセージ送信は無料で、お金が関わる機能は、プロダクトが十分に育つまではあえて実装していません。</p>
+        <dl class="case-meta">
+          <div><dt>担当内容</dt><dd>企画 · デザイン · 開発</dd></div>
+          <div><dt>現在の状態</dt><dd>開発中 · 公開サイトは閲覧可能</dd></div>
+          <div><dt>使用技術</dt><dd>Next.js · TypeScript · Supabase</dd></div>
+          <div><dt>リンク</dt><dd><a href="https://konnichiwatalk.live" target="_blank" rel="noopener noreferrer">konnichiwatalk.live ↗</a></dd></div>
+        </dl>
+      </div>
+    </section>
+    <div class="container case-main">
+<section class="case-section" aria-labelledby="cs-problem">
+        <h2 id="cs-problem">課題</h2>
+        <p>日本の文化が好きな海外の人たちは、日本の人と実際に話したいと考えることがよくあります。出会い系アプリでも、語学スクールの仲介プラットフォームでも、コイン制のメッセージ課金でもなく、文化の交流や言語交換を目的とした場所です。Konnichiwa Talk はその前提で設計しています。</p>
+        <figure class="shot">
+          <img src="/assets/images/projects/konnichiwa-talk-homepage.webp" width="1440" height="900" alt="Konnichiwa Talk の日本語トップページ。日本の人と自然な会話ができることを紹介している" loading="lazy">
+          <figcaption>日本語で表示される公開中のトップページ（2026年12月10日撮影）。画面内の吹き出しはサイト自体が「イメージ」と明記しているデザインであり、実際の会話ではありません。</figcaption>
+        </figure>
+      </section>
+<section class="case-section" aria-labelledby="cs-built">
+        <h2 id="cs-built">開発した内容</h2>
+        <p>Konnichiwa Talk は私が個人で企画・デザイン・開発を行っています。ファンとホストのアカウント、ホストの検索、無料で使えるメッセージ送信、ホストの登録と承認フロー、管理側の機能などを実装しています。公開サイトは稼働中ですが、アカウントやメッセージ画面にはログインが必要なため、このページではプライベートな会話画面ではなく公開トップページのみを紹介します。</p>
+      </section>
+<section class="case-section" aria-labelledby="cs-arch">
+        <h2 id="cs-arch">アーキテクチャ</h2>
+        <p>Next.js アプリケーション1つを Vercel で運用し、PostgreSQL、認証、ストレージには Supabase を利用しています。別途バックエンドサーバーを運用する必要はありません。データ取得は Server Component を基本とし、チャットなどの対話操作は Client Component、Webhook や Cron は Route Handler で処理します。データベースのスキーマと行レベルセキュリティ（RLS）は <code>supabase/migrations/</code> のマイグレーションが正となります。機能ごとに1つのマイグレーションを作成し、順番に適用します。</p>
+        <figure class="shot">
+          <img src="/assets/images/projects/konnichiwa-talk-mobile.webp" width="390" height="844" alt="モバイル幅で表示した Konnichiwa Talk のトップページ" loading="lazy" style="max-width:360px">
+          <figcaption>同じトップページのモバイル表示（幅390px、2026年12月10日撮影）。</figcaption>
+        </figure>
+      </section>
+<section class="case-section" aria-labelledby="cs-decisions">
+        <h2 id="cs-decisions">技術的な判断</h2>
+        <ul>
+          <li><strong>ウォレットやコインは作らない。</strong>貯蔵型の電子的な価値を持たせないことで、資金決済法における前払式支払手段の登録問題を、事業の初期段階では回避できます。</li>
+          <li><strong>課金機能は機能フラグで後回し。</strong>サブスクリプションや報酬のフラグは初期設定でオフにし、Stripe のコードは残していますが、決済や支払いは有効化していません。将来の収益分配の設計（エンゲージメントに応じた重み付け計算）は、データベースに依存しない純粋な関数としてユニットテスト可能に実装しましたが、まだ有効化していません。</li>
+          <li><strong>スコア計算は純粋関数で。</strong>エンゲージメントの計算ロジックをデータベースから切り離したことで、テストと監査がしやすくなっています。</li>
+          <li><strong>セキュリティ文書も成果物として。</strong>ホストの権限管理、アカウント削除の安全性、データの保持とバックアップ、法務面の準備状況について、リポジトリ内に報告書を整備しています。</li>
+        </ul>
+      </section>
+<section class="case-section" aria-labelledby="cs-testing">
+        <h2 id="cs-testing">テスト</h2>
+        <p>リポジトリの品質ゲートはCIと同一のコマンドを使用しています。Lint、型チェック、そして特に純粋関数のエンゲージメント計算や権限ルールを対象としたカバレッジ付きユニットテストです。</p>
+      </section>
+<section class="case-section" aria-labelledby="cs-results">
+        <h2 id="cs-results">結果と正直な現状</h2>
+        <dl class="facts">
+          <div class="fact-row"><dt>公開サイト</dt><dd>konnichiwatalk.live にアクセスでき、日本語のトップページが表示されます（2026年12月10日確認）。</dd></div>
+          <div class="fact-row"><dt>ユーザー数・売上</dt><dd>数値は公表していません。サービスは開発中であり事業としては立ち上げ前の段階です。メッセージは無料で、サブスクリプションは利用できません。</dd></div>
+          <div class="fact-row"><dt>有料機能</dt><dd>設計段階にあり、後回しにして無効化しています。利用可能な有料プランとして読める内容はありません。</dd></div>
+        </dl>
+      </section>
+<section class="case-section" aria-labelledby="cs-lessons">
+        <h2 id="cs-lessons">学んだこと</h2>
+        <p>「設計したもの」と「公開したもの」を分けることの大切さを学びました。紙面上のマネタイズモデルは機能ではなく、機能フラグとマイグレーションにより、存在しないものをあたかも存在するかのように見せずに準備を進められます。また、アクセス制御を画面の後付けではなくデータベース側で設計する「スキーマとRLSを先に」という考え方も身につきました。</p>
+        <nav class="case-nav" aria-label="ケーススタディのナビゲーション">
+          <a class="text-link" href="/ja/projects/devpulse/">次へ：DevPulse Tracker →</a>
+          <a class="text-link" href="/ja/projects/critique/">← Critique</a>
+        </nav>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-line">© 2026 Dinesh Bista · <a href="/ja/">dineshbista.com.np</a></p>
+    </div>
+  </footer>
+  <script src="/scripts.js"></script>
+</body>
+</html>

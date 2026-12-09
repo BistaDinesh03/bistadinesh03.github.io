@@ -1,30 +1,26 @@
-<h1 align="center">Dinesh Bista | Portfolio</h1>
+# Dinesh Bista — Portfolio
 
-<p align="center">
-  Personal website showcasing my projects, skills, and experience.
-</p>
+Personal website of Dinesh Bista, a Japan-based junior software developer and IT student at ASO College of Business and Computer Science (expected graduation: March 2028).
 
-<p align="center">
-  <a href="https://bistadinesh03.github.io">
-    <img src="https://img.shields.io/badge/Live%20Demo-Visit%20Portfolio-blue?style=for-the-badge" alt="Live Demo">
-  </a>
-</p>
+Live site: https://dineshbista.com.np
 
----
+## About this repository
 
-## About
+Static HTML, CSS, and vanilla JavaScript — no build step, no dependencies. GitHub Pages serves the site from the repository root (`CNAME`: `dineshbista.com.np`).
 
-This repository contains the source code for my personal portfolio website.
+- English: `/`
+- Japanese: `/ja/`
+- Project case studies: `/projects/…` and `/ja/projects/…`
 
-## Tech Stack
+## Local preview
 
-```text
-HTML5 • CSS3 • JavaScript
+```powershell
+python -m http.server 8144 --bind 127.0.0.1
 ```
 
-## Features
+Then open http://127.0.0.1:8144/
 
-- Responsive layout
-- Project showcase
-- Skills overview
-- Contact form
+## Contact
+
+- Email: dineshbista123@outlook.com
+- GitHub: https://github.com/BistaDinesh03

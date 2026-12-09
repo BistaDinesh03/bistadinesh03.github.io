@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevPulse Tracker ケーススタディ｜ディネシュ・ビスタ</title>
+  <meta name="description" content="ケーススタディ：VS Code Marketplace で公開中の、ローカルファーストなコーディング活動トラッカー「DevPulse Tracker」。TypeScript、実行時依存なし、テレメトリなしという設計を紹介します。">
+  <link rel="canonical" href="https://dineshbista.com.np/ja/projects/devpulse/">
+  <link rel="alternate" hreflang="en" href="https://dineshbista.com.np/projects/devpulse/">
+  <link rel="alternate" hreflang="ja" href="https://dineshbista.com.np/ja/projects/devpulse/">
+  <link rel="alternate" hreflang="x-default" href="https://dineshbista.com.np/projects/devpulse/">
+  <meta property="og:title" content="DevPulse Tracker ケーススタディ｜ディネシュ・ビスタ">
+  <meta property="og:description" content="データを外部に送らない、ローカルファーストの VS Code コーディングトラッカー。Marketplace で公開中です。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://dineshbista.com.np/ja/projects/devpulse/">
+  <meta property="og:image" content="https://dineshbista.com.np/assets/images/projects/devpulse-dashboard.webp">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:image" content="https://dineshbista.com.np/assets/images/projects/devpulse-dashboard.webp">
+  <link rel="icon" type="image/x-icon" href="/fevilogo.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Merriweather:ital,opsz,wght@0,400..900,400;0,400..900,700;1,400..900,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">本文へスキップ</a>
+  <noscript>
+    <style>
+      .nav-toggle { display: none !important; }
+      .main-nav { position: static !important; width: auto !important; background: transparent !important; border: 0 !important; padding: 0 !important; box-shadow: none !important; opacity: 1 !important; visibility: visible !important; transform: none !important; }
+      .nav-links { flex-direction: row !important; flex-wrap: wrap !important; gap: 0.5rem 1.25rem !important; }
+      .nav-link { font-size: 0.95rem !important; }
+    </style>
+  </noscript>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/ja/" class="logo">Dinesh Bista</a>
+      <nav id="primary-nav" class="main-nav" aria-label="メインナビゲーション">
+        <ul class="nav-links"><li><a href="/ja/#work" class="nav-link">制作実績</a></li><li><a href="/ja/#about" class="nav-link">私について</a></li><li><a href="/ja/#skills" class="nav-link">技術スキル</a></li><li><a href="/ja/#education" class="nav-link">学歴</a></li><li><a href="/ja/#experience" class="nav-link">職歴</a></li><li><a href="/ja/#contact" class="nav-link">お問い合わせ</a></li></ul>
+      </nav>
+      <div class="header-tools">
+        <div class="lang-switch" aria-label="言語">
+          <a href="/projects/devpulse/" hreflang="en">EN</a><span class="lang-sep" aria-hidden="true">|</span><a href="/ja/projects/devpulse/" hreflang="ja" aria-current="page">JA</a>
+        </div>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="ナビゲーションを開閉">
+          <span class="nav-toggle__icon" aria-hidden="true"><span class="nav-toggle__line"></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="case-hero" aria-labelledby="case-title">
+      <div class="container">
+        <a class="back-link" href="/ja/#work">← 制作実績の一覧へ</a>
+        <p class="eyebrow">ケーススタディ</p>
+        <h1 id="case-title" class="case-title">DevPulse Tracker</h1>
+        <p class="case-summary">編集の活動を、コーディング時間や連続記録、目標、プロジェクト、Git の活動といった個人的な分析に変える VS Code 拡張機能です。すべてのデータは開発者自身のマシンの中に留まります。</p>
+        <dl class="case-meta">
+          <div><dt>担当内容</dt><dd>デザイン · 開発 · 公開</dd></div>
+          <div><dt>現在の状態</dt><dd>VS Code Marketplace で公開中</dd></div>
+          <div><dt>使用技術</dt><dd>TypeScript · VS Code API</dd></div>
+          <div><dt>リンク</dt><dd><a href="https://marketplace.visualstudio.com/items?itemName=bistadev.devpulse-code" target="_blank" rel="noopener noreferrer">Marketplace ↗</a> · <a href="https://github.com/BistaDinesh03/devpulse-tracker" target="_blank" rel="noopener noreferrer">GitHub ↗</a></dd></div>
+        </dl>
+      </div>
+    </section>
+    <div class="container case-main">
+<section class="case-section" aria-labelledby="cs-problem">
+        <h2 id="cs-problem">課題</h2>
+        <p>開発者は自分の働き方を振り返りたいものです。どれだけ集中して作業したのか、忙しい週でも連続記録が続いているか。しかし多くのコーディング時間トラッカーはアカウント登録を求め、データを外部に送ります。DevPulse は逆の前提から出発しました。データがマシンの外に出る必要はない、という考え方です。</p>
+        <figure class="shot">
+          <img src="/assets/images/projects/devpulse-dashboard.webp" width="1600" height="671" alt="DevPulse のダッシュボード。本日のコーディング時間、連続記録、集中時間、目標の進捗が表示されている" loading="lazy">
+          <figcaption>DevPulse のダッシュボード（プロジェクトのリポジトリ内のスクリーンショット）。表示されている数値はリポジトリで既に公開されている私自身のローカル利用データであり、他の利用者に関する主張ではありません。</figcaption>
+        </figure>
+      </section>
+<section class="case-section" aria-labelledby="cs-built">
+        <h2 id="cs-built">開発した内容</h2>
+        <ul>
+          <li>バックグラウンドで自動的にコーディング時間を記録し、日次・週次・月次の目標を設定できます。</li>
+          <li>現在の連続記録と最長記録、半年分の活動ヒートマップ、週ごとの棒グラフを表示します。</li>
+          <li>すべてのワークスペースについて、プロジェクトごとの内訳（時間、活動した日数、ファイル数、主要言語）を集計します。</li>
+          <li>Git の活動として、本日・今週・今月・全期間のコミット数、現在のブランチ、最近のメッセージを表示します。</li>
+          <li>週次インサイトと「Developer Wrapped」形式のまとめ、4種類の共有カードを作成できます。</li>
+          <li>ローカルデータをいつでも JSON でエクスポートできます。</li>
+        </ul>
+      </section>
+<section class="case-section" aria-labelledby="cs-arch">
+        <h2 id="cs-arch">アーキテクチャ</h2>
+        <p>VS Code API を直接利用した TypeScript 製の拡張機能です（<code>src/extension.ts</code> と小さな Git 用ユーティリティモジュール）。<strong>実行時の依存ライブラリはゼロ</strong>で、開発用依存は TypeScript と VS Code / Node の型定義のみです。データはディスク上のファイルとしてローカルに保存されます。拡張機能のソースを確認するとネットワーク呼び出しは一切なく、プライバシーへの配慮は「約束」ではなく検証可能な形になっています。</p>
+      </section>
+<section class="case-section" aria-labelledby="cs-decisions">
+        <h2 id="cs-decisions">技術的な判断</h2>
+        <ul>
+          <li><strong>ローカルファーストを設計の中心に。</strong>アカウントも、クラウド同期も、テレメトリもありません。オフライン利用とプライバシーは設定ではなく設計そのものから得られます。</li>
+          <li><strong>実行時依存ゼロ。</strong>サプライチェーンのリスクを抑え、インストールも小さく保てます。必要なものはすべて VS Code 自体から得られます。</li>
+          <li><strong>コマンドをインターフェースに。</strong>ダッシュボード、まとめ、共有カード、エクスポートはすべて VS Code のコマンドとして提供し、コマンドパレットから見つけられます。</li>
+        </ul>
+      </section>
+<section class="case-section" aria-labelledby="cs-challenges">
+        <h2 id="cs-challenges">開発上の課題</h2>
+        <p>サーバーでセッションを突き合わせることなく、ローカルのエディタイベントだけで意味のある「コーディング時間」を導くことと、ワークスペースごとに Git の活動を集計することです。どちらも、集計コードをシンプルでローカル、検証可能に保つ方向で解消しました。</p>
+      </section>
+<section class="case-section" aria-labelledby="cs-testing">
+        <h2 id="cs-testing">テストと確認方法</h2>
+        <p>リポジトリは TypeScript コンパイラでビルドし（<code>compile</code> / <code>package</code> / <code>publish</code> スクリプト）、パッケージ化した拡張機能は実際に使いながら、Marketplace の掲載内容と合わせて確認しています。自動テストスイートがあるとは主張しません。現時点でテストスイートはまだありません。正直な改善の道筋は、集計ロジックへのユニットテスト追加だと考えています。</p>
+      </section>
+<section class="case-section" aria-labelledby="cs-results">
+        <h2 id="cs-results">実績（2026年12月10日確認）</h2>
+        <dl class="facts">
+          <div class="fact-row"><dt>Marketplace のバージョン</dt><dd>7.2.0（掲載ページとリポジトリの <code>package.json</code> が一致）。</dd></div>
+          <div class="fact-row"><dt>インストール数</dt><dd>Marketplace の掲載に表示される34インストール。インストール数はアクティブユーザー数ではなく、アクティブユーザー数の数字は主張していません。</dd></div>
+          <div class="fact-row"><dt>ライセンス</dt><dd>MIT。</dd></div>
+        </dl>
+        <figure class="shot" style="margin-top:24px">
+          <img src="/assets/images/projects/devpulse-marketplace.webp" width="1440" height="900" alt="DevPulse の VS Code Marketplace 掲載ページ。バージョン7.2.0と34インストールが表示されている" loading="lazy">
+          <figcaption>公開中の Marketplace 掲載ページ（2026年12月10日撮影）。上記のインストール数もここに表示されています。</figcaption>
+        </figure>
+      </section>
+<section class="case-section" aria-labelledby="cs-lessons">
+        <h2 id="cs-lessons">学んだこと</h2>
+        <p>制約は設計の材料になります。「オフラインで、ユーザーのディスク上で、依存ライブラリなし」という条件が、すべての機能判断を正当化しやすくしました。Marketplace への公開は、地味ですが必須の実務（パッケージング、バージョニング、掲載文、そして実物と一致するスクリーンショット）も教えてくれました。</p>
+        <nav class="case-nav" aria-label="ケーススタディのナビゲーション">
+          <a class="text-link" href="/ja/projects/forgefix/">次へ：ForgeFix →</a>
+          <a class="text-link" href="/ja/projects/konnichiwa-talk/">← Konnichiwa Talk</a>
+        </nav>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-line">© 2026 Dinesh Bista · <a href="/ja/">dineshbista.com.np</a></p>
+    </div>
+  </footer>
+  <script src="/scripts.js"></script>
+</body>
+</html>

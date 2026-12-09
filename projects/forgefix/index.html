@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ForgeFix Case Study · Dinesh Bista</title>
+  <meta name="description" content="Case study: ForgeFix, a Python CLI that health-checks and repairs open-source repositories with deterministic scoring. Typer, Rich, FastAPI, plugins, and an 85% coverage gate — published on PyPI.">
+  <link rel="canonical" href="https://dineshbista.com.np/projects/forgefix/">
+  <link rel="alternate" hreflang="en" href="https://dineshbista.com.np/projects/forgefix/">
+  <link rel="alternate" hreflang="ja" href="https://dineshbista.com.np/ja/projects/forgefix/">
+  <link rel="alternate" hreflang="x-default" href="https://dineshbista.com.np/projects/forgefix/">
+  <meta property="og:title" content="ForgeFix Case Study · Dinesh Bista">
+  <meta property="og:description" content="One command to set up, health-check, and repair any open-source project — deterministically scored, published on PyPI.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://dineshbista.com.np/projects/forgefix/">
+  <meta property="og:image" content="https://dineshbista.com.np/assets/images/projects/forgefix-terminal-demo.webp">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:image" content="https://dineshbista.com.np/assets/images/projects/forgefix-terminal-demo.webp">
+  <link rel="icon" type="image/x-icon" href="/fevilogo.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Merriweather:ital,opsz,wght@0,400..900,400;0,400..900,700;1,400..900,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <noscript>
+    <style>
+      .nav-toggle { display: none !important; }
+      .main-nav { position: static !important; width: auto !important; background: transparent !important; border: 0 !important; padding: 0 !important; box-shadow: none !important; opacity: 1 !important; visibility: visible !important; transform: none !important; }
+      .nav-links { flex-direction: row !important; flex-wrap: wrap !important; gap: 0.5rem 1.25rem !important; }
+      .nav-link { font-size: 0.95rem !important; }
+    </style>
+  </noscript>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="logo">Dinesh Bista</a>
+      <nav id="primary-nav" class="main-nav" aria-label="Main navigation">
+        <ul class="nav-links"><li><a href="/#work" class="nav-link">Work</a></li><li><a href="/#about" class="nav-link">About</a></li><li><a href="/#skills" class="nav-link">Skills</a></li><li><a href="/#education" class="nav-link">Education</a></li><li><a href="/#experience" class="nav-link">Experience</a></li><li><a href="/#contact" class="nav-link">Contact</a></li></ul>
+      </nav>
+      <div class="header-tools">
+        <div class="lang-switch" aria-label="Language">
+          <a href="/projects/forgefix/" hreflang="en" aria-current="page">EN</a><span class="lang-sep" aria-hidden="true">|</span><a href="/ja/projects/forgefix/" hreflang="ja">JA</a>
+        </div>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+          <span class="nav-toggle__icon" aria-hidden="true"><span class="nav-toggle__line"></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="case-hero" aria-labelledby="case-title">
+      <div class="container">
+        <a class="back-link" href="/#work">← All projects</a>
+        <p class="eyebrow">Case study</p>
+        <h1 id="case-title" class="case-title">ForgeFix</h1>
+        <p class="case-summary">One command to set up, health-check, and repair any open-source project. ForgeFix scores a repository from 0–100 with thirteen deterministic rules, then repairs only what is safe to repair.</p>
+        <dl class="case-meta">
+          <div><dt>My role</dt><dd>Main author · maintainer</dd></div>
+          <div><dt>Status</dt><dd>Published on PyPI (Beta)</dd></div>
+          <div><dt>Stack</dt><dd>Python · Typer · Rich · FastAPI</dd></div>
+          <div><dt>Links</dt><dd><a href="https://pypi.org/project/forgefix/" target="_blank" rel="noopener noreferrer">PyPI ↗</a> · <a href="https://github.com/BistaDinesh03/forgefix" target="_blank" rel="noopener noreferrer">GitHub ↗</a></dd></div>
+        </dl>
+      </div>
+    </section>
+    <div class="container case-main">
+<section class="case-section" aria-labelledby="cs-problem">
+        <h2 id="cs-problem">The problem</h2>
+        <p>Cloning a new repository usually starts a scavenger hunt: no lockfile, no one-command install, no CI, no security policy. ForgeFix treats “is this repository ready for contributors?” as a checkable, scorable question instead of a vibe.</p>
+        <figure class="shot">
+          <img src="/assets/images/projects/forgefix-terminal-demo.webp" width="1200" height="700" alt="ForgeFix terminal demo showing the share command printing a ready-to-post health score" loading="lazy">
+          <figcaption>Still from the project's own terminal demo (<code>forgefix share</code> output for the forgefix repository itself, from the repo's <code>demo/</code> assets).</figcaption>
+        </figure>
+      </section>
+<section class="case-section" aria-labelledby="cs-built">
+        <h2 id="cs-built">What I built</h2>
+        <ul>
+          <li><code>forgefix doctor</code> — health table with fix suggestions (also emits JSON for machines).</li>
+          <li><code>forgefix up</code> — dry-run bring-up plan by default; <code>--apply</code> repairs setup, creates a venv, installs, and runs tests. It never overwrites an existing file and never invents a LICENSE.</li>
+          <li><code>report</code>, <code>badge</code>, and <code>share</code> for turning a score into a markdown report or a ready-to-post update.</li>
+          <li><code>serve</code> — an HTTP API (<code>/health</code>, <code>/doctor</code>, <code>/report</code>) running the identical scanner.</li>
+          <li>A plugin system: checks register via the <code>forgefix.plugins</code> entry point, and a broken plugin is logged and skipped — it cannot break a scan.</li>
+        </ul>
+      </section>
+<section class="case-section" aria-labelledby="cs-decisions">
+        <h2 id="cs-decisions">Technical decisions</h2>
+        <ul>
+          <li><strong>Deterministic scoring.</strong> Every rule carries fixed fail/warn weights; the score starts at 100 and subtracts deductions. No heuristics, no network calls — the same repository always scores the same, and tests pin the exact numbers.</li>
+          <li><strong>One scanner, three surfaces.</strong> CLI, HTTP API, and CI gate (exit code 2 below <code>--min-score</code>) all call the same rules, so the score cannot drift between contexts.</li>
+          <li><strong>Safe repair by construction.</strong> Generated files (Dockerfile, CI workflow, SECURITY.md, .env.example) are created only when missing.</li>
+          <li><strong>Honest scope.</strong> ForgeFix checks that a security <em>policy exists</em> — it is not a vulnerability scanner, package manager, or linter replacement, and says so in its docs.</li>
+        </ul>
+      </section>
+<section class="case-section" aria-labelledby="cs-testing">
+        <h2 id="cs-testing">Testing</h2>
+        <p>Pytest with fixtures whose scores are pinned (a deliberately broken fixture and a minimal clean one), an 85% coverage gate configured in <code>pyproject.toml</code>, plus Ruff, Bandit, and MyPy in the dev tooling. CI runs the suite with coverage on every change.</p>
+      </section>
+<section class="case-section" aria-labelledby="cs-results">
+        <h2 id="cs-results">Results — verified 10 December 2026</h2>
+        <dl class="facts">
+          <div class="fact-row"><dt>PyPI release</dt><dd>Version 0.3.0 is the latest release (PyPI JSON API); classified Development Status :: 4 - Beta.</dd></div>
+          <div class="fact-row"><dt>Downloads</dt><dd>2,143 total downloads across all versions per pepy.tech. Downloads include CI and mirrors — they are not users, and I don't present them as such.</dd></div>
+          <div class="fact-row"><dt>Stack (verified)</dt><dd>Typer + Rich CLI, FastAPI/Uvicorn HTTP API, Pydantic, PyYAML — from <code>pyproject.toml</code>. (An earlier version of this portfolio incorrectly said “Click”; corrected.)</dd></div>
+        </dl>
+      </section>
+<section class="case-section" aria-labelledby="cs-lessons">
+        <h2 id="cs-lessons">Lessons learned</h2>
+        <p>ForgeFix is where “make it deterministic” stopped being a slogan: pinned weights and fixture scores forced every design choice to be explainable. It also taught me packaging discipline — long-form README rendering on PyPI, entry-point plugins, and release hygiene are part of the product, not chores around it.</p>
+        <nav class="case-nav" aria-label="Case study navigation">
+          <a class="text-link" href="/projects/devpulse/">← DevPulse Tracker</a>
+          <a class="text-link" href="/#work">All projects →</a>
+        </nav>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-line">© 2026 Dinesh Bista · <a href="/">dineshbista.com.np</a></p>
+    </div>
+  </footer>
+  <script src="/scripts.js"></script>
+</body>
+</html>
