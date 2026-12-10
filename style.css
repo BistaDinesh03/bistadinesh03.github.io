@@ -571,6 +571,14 @@ html[lang="ja"] .display { letter-spacing: -0.02em; line-height: 1.08; }
   margin-top: 8px;
 }
 
+/* Inline variant: badge + note flow as one combined status paragraph. */
+.work-status--inline .status-note {
+  display: inline;
+  font-size: 0.875rem;
+  margin: 0 0 0 10px;
+  vertical-align: middle;
+}
+
 .work-links { display: flex; flex-wrap: wrap; gap: 10px 22px; }
 
 .work-links a {
