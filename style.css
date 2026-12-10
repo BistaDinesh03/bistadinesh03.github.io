@@ -495,7 +495,11 @@ html[lang="ja"] .display { letter-spacing: -0.02em; line-height: 1.08; }
   border-top: 1px solid var(--rule);
 }
 
-.work-row--reverse .work-media { order: -1; }
+/* Reversed rows: swap body/media columns explicitly.
+   (Flex/grid `order` alone would push the media into the 72px index column.) */
+.work-row--reverse .work-index { grid-column: 1; }
+.work-row--reverse .work-body { grid-column: 3; }
+.work-row--reverse .work-media { grid-column: 2; }
 
 .work-index {
   font-family: var(--mono);
@@ -567,6 +571,14 @@ html[lang="ja"] .display { letter-spacing: -0.02em; line-height: 1.08; }
   margin-top: 8px;
 }
 
+/* Inline variant: badge + note flow as one combined status paragraph. */
+.work-status--inline .status-note {
+  display: inline;
+  font-size: 0.875rem;
+  margin: 0 0 0 10px;
+  vertical-align: middle;
+}
+
 .work-links { display: flex; flex-wrap: wrap; gap: 10px 22px; }
 
 .work-links a {
@@ -594,6 +606,9 @@ html[lang="ja"] .display { letter-spacing: -0.02em; line-height: 1.08; }
   object-position: top center;
 }
 
+/* Panoramic screenshots (e.g. DevPulse dashboard 1600×671): wider box so the
+   contain-fitted image fills the column instead of letterboxing small. */
+.work-media--contain { aspect-ratio: 21 / 10; }
 .work-media--contain img { object-fit: contain; background: var(--ink); }
 
 .work-feature .work-media { border-color: rgba(242, 239, 230, 0.3); background: var(--ink-2); }
@@ -914,9 +929,10 @@ html[lang="ja"] .case-title { line-height: 1.2; letter-spacing: -0.01em; }
 
   .work-row { grid-template-columns: 1fr; gap: 16px; padding: 40px 0; }
   .work-index { padding-top: 0; }
-  .work-row--reverse .work-media { order: 0; }
+  .work-row--reverse .work-index,
+  .work-row--reverse .work-body,
+  .work-row--reverse .work-media { grid-column: auto; }
   .work-media { order: -1; }
-  .work-row--reverse .work-media { order: -1; }
 
   .about-grid { grid-template-columns: 1fr; }
 
