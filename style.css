@@ -514,11 +514,14 @@ html[lang="ja"] .display { letter-spacing: -0.02em; line-height: 1.08; }
   border-top: 1px solid var(--rule);
 }
 
-/* Reversed rows: swap body/media columns explicitly.
-   (Flex/grid `order` alone would push the media into the 72px index column.) */
-.work-row--reverse .work-index { grid-column: 1; }
-.work-row--reverse .work-body { grid-column: 3; }
-.work-row--reverse .work-media { grid-column: 2; }
+/* Reversed rows: swap body/media columns explicitly, all pinned to row 1.
+   (Flex/grid `order` alone pushed the media into the 72px index column, and
+   definite columns without a definite row let sparse auto-placement drop the
+   media into a second row hundreds of px below the title.) */
+.work-row--reverse { grid-template-columns: 72px minmax(0, 7fr) minmax(0, 5fr); }
+.work-row--reverse .work-index { grid-column: 1; grid-row: 1; }
+.work-row--reverse .work-body { grid-column: 3; grid-row: 1; }
+.work-row--reverse .work-media { grid-column: 2; grid-row: 1; }
 
 .work-index {
   font-family: var(--mono);
@@ -625,9 +628,10 @@ html[lang="ja"] .display { letter-spacing: -0.02em; line-height: 1.08; }
   object-position: top center;
 }
 
-/* Panoramic screenshots (e.g. DevPulse dashboard 1600×671): wider box so the
-   contain-fitted image fills the column instead of letterboxing small. */
-.work-media--contain { aspect-ratio: 21 / 10; }
+/* Panoramic screenshots (e.g. DevPulse dashboard 1600×671): match the native
+   ratio exactly so the contain-fitted image fills the box edge-to-edge —
+   no letterbox bars, no crop, no distortion. */
+.work-media--contain { aspect-ratio: 1600 / 671; }
 .work-media--contain img { object-fit: contain; background: var(--ink); }
 
 .work-feature .work-media { border-color: rgba(242, 239, 230, 0.3); background: var(--ink-2); }
@@ -949,9 +953,10 @@ html[lang="ja"] .case-title { line-height: 1.2; letter-spacing: -0.01em; }
 
   .work-row { grid-template-columns: 1fr; gap: 16px; padding: 40px 0; }
   .work-index { padding-top: 0; }
+  .work-row--reverse { grid-template-columns: 1fr; }
   .work-row--reverse .work-index,
   .work-row--reverse .work-body,
-  .work-row--reverse .work-media { grid-column: auto; }
+  .work-row--reverse .work-media { grid-column: auto; grid-row: auto; }
   .work-media { order: -1; }
 
   .about-grid { grid-template-columns: 1fr; }
