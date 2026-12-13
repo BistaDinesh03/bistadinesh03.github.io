@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dinesh Bista · Junior Software Developer &amp; IT Student in Japan</title>
-  <meta name="description" content="Dinesh Bista — Japan-based junior software developer &amp; IT student (ASO College, graduating March 2028) building web apps and developer tools.">
+  <meta name="description" content="Dinesh Bista — Japan-based junior software developer &amp; IT student (ASO College, graduating March 2028). Python/FastAPI and web apps; EN/JA portfolio.">
   <meta name="author" content="Dinesh Bista">
   <link rel="canonical" href="https://dineshbista.com.np/">
   <link rel="alternate" hreflang="en" href="https://dineshbista.com.np/">
@@ -35,22 +35,33 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Dinesh Bista",
-    "url": "https://dineshbista.com.np/",
-    "email": "mailto:dineshbista123@outlook.com",
-    "jobTitle": "Junior Software Developer",
-    "address": { "@type": "PostalAddress", "addressCountry": "JP" },
-    "alumniOf": {
-      "@type": "CollegeOrUniversity",
-      "name": "ASO College of Business and Computer Science"
-    },
-    "sameAs": [
-      "https://github.com/BistaDinesh03",
-      "https://critique.page",
-      "https://konnichiwatalk.live"
-    ],
-    "knowsLanguage": ["en", "ja", "ne"]
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://dineshbista.com.np/#person",
+        "name": "Dinesh Bista",
+        "url": "https://dineshbista.com.np/",
+        "email": "mailto:dineshbista123@outlook.com",
+        "jobTitle": "Junior Software Developer",
+        "address": { "@type": "PostalAddress", "addressCountry": "JP" },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "ASO College of Business and Computer Science"
+        },
+        "sameAs": [
+          "https://github.com/BistaDinesh03"
+        ],
+        "knowsLanguage": ["en", "ja", "ne"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://dineshbista.com.np/#website",
+        "url": "https://dineshbista.com.np/",
+        "name": "Dinesh Bista Portfolio",
+        "inLanguage": ["en", "ja"],
+        "publisher": { "@id": "https://dineshbista.com.np/#person" }
+      }
+    ]
   }
   </script>
 </head>
