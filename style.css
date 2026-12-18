@@ -572,6 +572,89 @@ html[lang="ja"] .display { letter-spacing: -0.02em; line-height: 1.08; }
 
 .work-status { margin-bottom: 24px; }
 
+.status-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+/* Scannable Problem / What I built facts for each project */
+.work-facts {
+  display: grid;
+  gap: 10px;
+  margin: 0 0 18px;
+  max-width: 56ch;
+}
+
+.work-facts > div {
+  display: grid;
+  grid-template-columns: 92px minmax(0, 1fr);
+  gap: 12px;
+}
+
+.work-facts dt {
+  font-family: var(--mono);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+  padding-top: 4px;
+}
+
+.work-facts dd {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.65;
+}
+
+/* Compact metric strip: label + value, same system as the featured ledger */
+.work-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 28px;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  padding: 10px 0;
+  margin: 0 0 8px;
+}
+
+.work-metrics > div { display: flex; align-items: baseline; gap: 8px; }
+
+.work-metrics dt {
+  font-family: var(--mono);
+  font-size: 0.6875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+}
+
+.work-metrics dd {
+  margin: 0;
+  font-weight: 800;
+  font-size: 1.0625rem;
+  color: var(--ink);
+}
+
+.work-checked {
+  font-family: var(--mono);
+  font-size: 0.6875rem;
+  line-height: 1.6;
+  color: var(--muted);
+  margin: 0 0 16px;
+}
+
+.work-feature .work-facts dt { color: var(--on-dark-muted); }
+.work-feature .work-facts dd { color: var(--paper-dim); }
+.work-feature .work-metrics { border-color: rgba(242, 239, 230, 0.25); }
+.work-feature .work-metrics dt { color: var(--on-dark-muted); }
+.work-feature .work-metrics dd { color: var(--paper); }
+.work-feature .work-checked { color: var(--on-dark-muted); }
+.work-feature .status-tag { color: var(--paper); border-color: rgba(242, 239, 230, 0.5); }
+.work-feature .status-tag--live { color: var(--accent-bright); border-color: var(--accent-bright); }
+.work-feature .work-feature-desc { margin-bottom: 20px; }
+
 .status-tag {
   display: inline-block;
   font-family: var(--mono);
@@ -1027,4 +1110,6 @@ html[lang="ja"] .case-title { line-height: 1.2; letter-spacing: -0.01em; }
 
   .header-tools { margin-left: 4px; gap: 8px; }
   .section-head { gap: 12px; }
+  .work-facts > div { grid-template-columns: 1fr; gap: 2px; }
+  .work-metrics { gap: 6px 20px; }
 }
