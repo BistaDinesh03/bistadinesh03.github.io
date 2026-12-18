@@ -151,7 +151,15 @@
           <div class="work-feature-grid">
             <div>
               <h3 class="work-feature-title">Critique</h3>
-              <p class="work-feature-desc">A human-feedback platform where builders share a project, ask one focused question, and receive feedback written by people. I founded Critique and maintain it: FastAPI backend, PostgreSQL, GitHub OAuth, passwordless email sign-in.</p>
+              <div class="status-tags">
+                <span class="status-tag status-tag--live">Live</span>
+                <span class="status-tag">Open source</span>
+              </div>
+              <p class="work-feature-desc">A feedback platform for people who build things: share a project, ask one focused question, and get honest answers from other makers instead of “looks good”. I founded Critique and maintain it.</p>
+              <dl class="work-facts">
+                <div><dt>Problem</dt><dd>Generic “what do you think?” feedback is polite but useless; makers need focused, comparable answers.</dd></div>
+                <div><dt>What I built</dt><dd>The whole product: FastAPI backend, PostgreSQL data model, GitHub OAuth and passwordless email sign-in, public Discover feed, private written feedback with owner-only export, and a Pytest suite covering API, security, and privacy rules.</dd></div>
+              </dl>
               <p class="work-stack">Python · FastAPI · SQLAlchemy · PostgreSQL · HTML · CSS · JavaScript · Pytest</p>
               <div class="work-links">
                 <a href="/projects/critique/">Case study →</a>
@@ -165,12 +173,13 @@
             </figure>
           </div>
           <dl class="feature-stats">
-            <div class="feature-stat"><dt>Members</dt><dd>23</dd></div>
-            <div class="feature-stat"><dt>Public projects</dt><dd>24</dd></div>
-            <div class="feature-stat"><dt>Feedback responses</dt><dd>83</dd></div>
-            <div class="feature-stat"><dt>GitHub forks</dt><dd>75</dd></div>
+            <div class="feature-stat"><dt>Members</dt><dd>29</dd></div>
+            <div class="feature-stat"><dt>Public projects</dt><dd>28</dd></div>
+            <div class="feature-stat"><dt>Feedback responses</dt><dd>101</dd></div>
+            <div class="feature-stat"><dt>GitHub forks</dt><dd>79</dd></div>
           </dl>
-          <p class="footnote">Checked 10 December 2026. Members = counter on the live Critique homepage; projects/responses summed from Critique's public API; forks = GitHub repository forks (repository contributors are community members, not a team managed by the author).</p>
+          <p class="footnote">Statistics checked 18 December 2026. Members = counter on the live Critique homepage; projects and responses = summed from Critique's public API; forks, contributors, and stars = GitHub repository data. Contributors are community members who submitted pull requests, not a team managed by the author. Installs and downloads elsewhere are not users.</p>
+          <p class="work-checked work-checked--on-dark">Google Search (17 Sep – 16 Dec 2026): 10 clicks · 1.13K impressions · 0.9% CTR · avg position 8.7. Impressions = appearances in Google results; clicks = visits from those results. Not visitor counts.</p>
         </article>
 
         <article class="work-row">
@@ -178,9 +187,13 @@
           <div class="work-body">
             <h3 class="work-title">Konnichiwa Talk</h3>
             <p class="work-role">Concept · Design · Development</p>
-            <p class="work-desc">Japanese-first cultural conversation platform connecting international fans with Japanese hosts. Messaging is free; paid features are deliberately deferred until the product earns them.</p>
+            <p class="work-desc">A Japanese-first cultural conversation platform where international fans talk with Japanese hosts about language and culture. Free messaging today; paid sessions, subscriptions, rewards, and payouts are not available yet.</p>
+            <dl class="work-facts">
+              <div><dt>Problem</dt><dd>Learners abroad want real conversation with Japanese people, without a dating app or a coin-based chat economy.</dd></div>
+              <div><dt>What I built</dt><dd>The product end to end: Next.js app, Supabase schema with row-level security, host discovery and approval, fan/host messaging, and admin tools. Billing is deliberately deferred and disabled behind feature flags.</dd></div>
+            </dl>
             <p class="work-stack">Next.js · TypeScript · Supabase · PostgreSQL · Vercel</p>
-            <p class="work-status"><span class="status-tag">In development</span></p>
+            <p class="work-status"><span class="status-tags"><span class="status-tag">In development</span><span class="status-tag">Testing in progress</span></span></p>
             <div class="work-links">
               <a href="/projects/konnichiwa-talk/">Case study →</a>
               <a href="https://konnichiwatalk.live" target="_blank" rel="noopener noreferrer">Live ↗</a>
@@ -196,9 +209,18 @@
           <div class="work-body">
             <h3 class="work-title">DevPulse Tracker</h3>
             <p class="work-role">Design · Development · Publishing</p>
-            <p class="work-desc">Local-first VS Code extension tracking coding time, streaks, goals, project insights, and Git activity. Works offline — no account, no cloud sync, no telemetry, zero runtime dependencies.</p>
+            <p class="work-desc">A local-first VS Code extension that turns coding activity into streaks, goals, project insights, and Git summaries. Your data stays on your machine.</p>
+            <dl class="work-facts">
+              <div><dt>Problem</dt><dd>Most coding-time trackers require an account and upload your activity; developers wanted insights without surveillance.</dd></div>
+              <div><dt>What I built</dt><dd>The full extension: activity tracking, dashboards, heatmaps, weekly insights, share cards, JSON export, and Marketplace packaging. No runtime dependencies, no network calls.</dd></div>
+            </dl>
             <p class="work-stack">TypeScript · VS Code API</p>
-            <p class="work-status"><span class="status-tag status-tag--live">34 installs · v7.2.0</span><span class="status-note">VS Code Marketplace, checked 10 Dec 2026 — installs, not active users</span></p>
+            <dl class="work-metrics">
+              <div><dt>Installs</dt><dd>35</dd></div>
+              <div><dt>Version</dt><dd>7.2.0</dd></div>
+            </dl>
+            <p class="work-checked">Checked 18 Dec 2026 on the VS Code Marketplace · installs are not active users.</p>
+            <p class="work-status"><span class="status-tags"><span class="status-tag status-tag--live">Live on Marketplace</span><span class="status-tag">Open source</span></span></p>
             <div class="work-links">
               <a href="/projects/devpulse/">Case study →</a>
               <a href="https://marketplace.visualstudio.com/items?itemName=bistadev.devpulse-code" target="_blank" rel="noopener noreferrer">Marketplace ↗</a>
@@ -215,9 +237,18 @@
           <div class="work-body">
             <h3 class="work-title">ForgeFix</h3>
             <p class="work-role">Design · Development · Maintaining</p>
-            <p class="work-desc">Python CLI that health-checks, sets up, and safely repairs open-source repositories with a deterministic 0–100 score — the same scanner behind the CLI, an HTTP API, and a CI gate. Published on PyPI.</p>
+            <p class="work-desc">A Python command-line tool that scores how ready an open-source repository is for contributors, then safely repairs the gaps it finds.</p>
+            <dl class="work-facts">
+              <div><dt>Problem</dt><dd>Fresh clones are a scavenger hunt: no lockfile, no CI, no security policy, no one-command setup.</dd></div>
+              <div><dt>What I built</dt><dd>Thirteen deterministic health rules with fixed weights, safe auto-repair that never overwrites files, a plugin system, an HTTP API, and a CI gate sharing one scanner. Tested with pinned-score fixtures and an 85% coverage gate.</dd></div>
+            </dl>
             <p class="work-stack">Python · Typer · Rich · FastAPI · PyYAML</p>
-            <p class="work-status"><span class="status-tag status-tag--live">PyPI v0.3.0 · 2,100+ downloads</span><span class="status-note">pepy.tech total, checked 10 Dec 2026 — downloads, not users</span></p>
+            <dl class="work-metrics">
+              <div><dt>Downloads</dt><dd>2,269</dd></div>
+              <div><dt>PyPI version</dt><dd>0.3.0</dd></div>
+            </dl>
+            <p class="work-checked">Checked 18 Dec 2026 on pepy.tech and PyPI · downloads include CI and mirrors, not users.</p>
+            <p class="work-status"><span class="status-tags"><span class="status-tag">Open source</span><span class="status-tag">Published on PyPI</span></span></p>
             <div class="work-links">
               <a href="/projects/forgefix/">Case study →</a>
               <a href="https://pypi.org/project/forgefix/" target="_blank" rel="noopener noreferrer">PyPI ↗</a>
@@ -234,9 +265,14 @@
           <div class="work-body">
             <h3 class="work-title">Move Out Japan</h3>
             <p class="work-role">Design · Development · Maintenance</p>
-            <p class="work-desc">English-language website publishing practical, source-based guides for moving out and everyday life in Japan, with moving and furniture-disposal support services. Dependency-free regression tests included.</p>
+            <p class="work-desc">An independently operated English-language site that helps foreigners leaving Japan understand disposal, deposit, and checkout procedures, and connects them with suitable existing service providers.</p>
+            <dl class="work-facts">
+              <div><dt>Problem</dt><dd>Moving out in Japan involves unfamiliar rules — appliance recycling, deposit deductions, utility cancellations, inspection day.</dd></div>
+              <div><dt>What I built</dt><dd>Source-based guides, a searchable article library, service and pricing pages, and a validated quote-request flow. The site refers work to existing providers; it does not operate a licensed collection company.</dd></div>
+            </dl>
             <p class="work-stack">HTML · CSS · Vanilla JavaScript · Cloudflare Pages</p>
-            <p class="work-status work-status--inline"><span class="status-tag status-tag--live">Live</span><span class="status-note">Indexed in Google Search — 11 clicks · ~1.5K impressions over 3 months (Search Console, owner-reported Dec 2026; search metrics, not visitors)</span></p>
+            <p class="work-checked">Google Search (17 Sep – 16 Dec 2026): 13 clicks · 1.65K impressions · 0.8% CTR · avg position 13.3. Impressions = appearances in Google results; clicks = visits from those results. Not visitor counts.</p>
+            <p class="work-status"><span class="status-tags"><span class="status-tag status-tag--live">Live</span></span></p>
             <div class="work-links">
               <a href="/projects/move-out-japan/">Case study →</a>
               <a href="https://moveoutjapan.pages.dev/" target="_blank" rel="noopener noreferrer">Live ↗</a>
@@ -261,7 +297,7 @@
         <div class="about-grid">
           <p class="about-lead">An international student in Japan who learns by building real software — and by keeping it running for the people who use it.</p>
           <div class="about-body">
-            <p>I'm Dinesh Bista from Nepal, studying International IT Engineering at ASO College of Business and Computer Science (麻生情報ビジネス専門学校) in Japan, with expected graduation in March 2028.</p>
+            <p>I'm Dinesh Bista from Nepal, studying International IT Engineering at ASO College of Business and Computer Science (麻生情報ビジネス専門学校) in Japan, with expected graduation in March 2028. I'm most interested in backend and web development.</p>
             <p>Over the past years I have designed, built, published, and maintained software on my own: an open-source feedback platform with an early community, a cultural conversation platform in development, a VS Code extension on the Marketplace, and a Python CLI on PyPI. That work — not coursework alone — is where my practical skills in frontend, backend, databases, and testing come from.</p>
             <p>Alongside studying, I work part-time in a Japanese convenience store. It has shaped how I communicate, take responsibility, and work to a team rhythm in a Japanese workplace. After graduation I aim to work as a junior software engineer in Japan and keep growing as an IT professional.</p>
           </div>
@@ -309,7 +345,7 @@
             <dd>Pytest · Playwright · Selenium (basic)</dd>
           </div>
         </dl>
-        <p class="footnote" style="margin-top:20px">Core technologies above are used in at least one project shown here. Items marked (basic) reflect foundational coursework and self-study.</p>
+        <p class="footnote" style="margin-top:20px">Practical project experience: the technologies above except those marked (basic). (basic) = foundational coursework or self-study, not yet production-tested.</p>
       </div>
     </section>
 

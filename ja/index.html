@@ -151,7 +151,15 @@
           <div class="work-feature-grid">
             <div>
               <h3 class="work-feature-title">Critique</h3>
-              <p class="work-feature-desc">作ったものを共有し、1つの質問に絞って、人からの率直なフィードバックをもらうためのプラットフォームです。私が企画し、現在もメンテナンスを担当しています。FastAPI のバックエンド、PostgreSQL、GitHub OAuth、パスワードレスメールログインで構築しています。</p>
+              <div class="status-tags">
+                <span class="status-tag status-tag--live">公開中</span>
+                <span class="status-tag">オープンソース</span>
+              </div>
+              <p class="work-feature-desc">作ったものを共有し、1つの質問に絞って、他の作り手から率直な回答をもらうフィードバックプラットフォームです。「いいですね」で終わらせないための仕組みです。私が企画し、メンテナンスを担当しています。</p>
+              <dl class="work-facts">
+                <div><dt>課題</dt><dd>漠然とした「どう思いますか？」への回答は優しいだけで役に立ちません。作り手には、的を絞った比較可能な回答が必要です。</dd></div>
+                <div><dt>開発した内容</dt><dd>プロダクト全体：FastAPI のバックエンド、PostgreSQL のデータモデル、GitHub OAuth とパスワードレスメールログイン、公開の Discover 一覧、オーナー限定エクスポート付きの非公開フィードバック、API・セキュリティ・プライバシーを対象とした Pytest スイート。</dd></div>
+              </dl>
               <p class="work-stack">Python · FastAPI · SQLAlchemy · PostgreSQL · HTML · CSS · JavaScript · Pytest</p>
               <div class="work-links">
                 <a href="/ja/projects/critique/">ケーススタディ →</a>
@@ -165,12 +173,13 @@
             </figure>
           </div>
           <dl class="feature-stats">
-            <div class="feature-stat"><dt>メンバー数</dt><dd>23</dd></div>
-            <div class="feature-stat"><dt>公開プロジェクト</dt><dd>24</dd></div>
-            <div class="feature-stat"><dt>フィードバック件数</dt><dd>83</dd></div>
-            <div class="feature-stat"><dt>GitHub フォーク</dt><dd>75</dd></div>
+            <div class="feature-stat"><dt>メンバー数</dt><dd>29</dd></div>
+            <div class="feature-stat"><dt>公開プロジェクト</dt><dd>28</dd></div>
+            <div class="feature-stat"><dt>フィードバック件数</dt><dd>101</dd></div>
+            <div class="feature-stat"><dt>GitHub フォーク</dt><dd>79</dd></div>
           </dl>
-          <p class="footnote">2026年12月10日時点の数字です。メンバー数は公開サイトのトップページに表示されているカウンター、プロジェクト数とフィードバック件数は Critique の公開APIから集計した値、フォーク数は GitHub リポジトリのフォーク数です。リポジトリへのコントリビューターはコミュニティの参加者であり、私が管理するチームではありません。</p>
+          <p class="footnote">2026年12月18日時点の数字です。メンバー数は公開サイトのトップページに表示されているカウンター、プロジェクト数とフィードバック件数は Critique の公開APIから集計した値、フォーク・コントリビューター・スターは GitHub リポジトリのデータです。コントリビューターはプルリクエストで参加したコミュニティのメンバーであり、私が管理するチームではありません。インストール数やダウンロード数はユーザー数ではありません。</p>
+          <p class="work-checked work-checked--on-dark">Google 検索（2026年9月17日〜12月16日）：クリック10回 · 表示1.13K回 · CTR 0.9% · 平均掲載順位8.7。表示回数は Google 検索結果に表示された回数、クリックはそこからの訪問を表します。訪問者数ではありません。</p>
         </article>
 
         <article class="work-row">
@@ -178,9 +187,13 @@
           <div class="work-body">
             <h3 class="work-title">Konnichiwa Talk</h3>
             <p class="work-role">企画 · デザイン · 開発</p>
-            <p class="work-desc">海外のファンと日本のホストをつなぐ、日本語中心の文化交流・会話プラットフォームです。メッセージ送信は無料で、有料機能はプロダクトが十分に育つまではあえて後回しにしています。</p>
+            <p class="work-desc">海外のファンと日本のホストが、言語や文化について話せる日本語中心の会話プラットフォームです。メッセージ送信は現在無料です。有料セッション、サブスクリプション、報酬、収益分配はまだ利用できません。</p>
+            <dl class="work-facts">
+              <div><dt>課題</dt><dd>海外の学習者は、出会い系アプリでもコイン制チャットでもなく、日本の人と実際に会話したいと考えています。</dd></div>
+              <div><dt>開発した内容</dt><dd>プロダクト全体：Next.js アプリ、行レベルセキュリティを含む Supabase スキーマ、ホスト検索と承認、ファン／ホスト間メッセージ、管理機能。課金は機能フラグで意図的に無効化しています。</dd></div>
+            </dl>
             <p class="work-stack">Next.js · TypeScript · Supabase · PostgreSQL · Vercel</p>
-            <p class="work-status"><span class="status-tag">開発中</span></p>
+            <p class="work-status"><span class="status-tags"><span class="status-tag">開発中</span><span class="status-tag">テスト進行中</span></span></p>
             <div class="work-links">
               <a href="/ja/projects/konnichiwa-talk/">ケーススタディ →</a>
               <a href="https://konnichiwatalk.live" target="_blank" rel="noopener noreferrer">公開サイト ↗</a>
@@ -196,9 +209,18 @@
           <div class="work-body">
             <h3 class="work-title">DevPulse Tracker</h3>
             <p class="work-role">デザイン · 開発 · 公開</p>
-            <p class="work-desc">コーディング時間、連続記録、目標、プロジェクトの状況、Gitの活動を記録する、ローカルファーストの VS Code 拡張機能です。オフラインで動作し、アカウント登録やクラウド同期、テレメトリはありません。実行時の依存ライブラリもゼロです。</p>
+            <p class="work-desc">コーディング時間、連続記録、目標、プロジェクトの状況、Git の活動を可視化するローカルファーストの VS Code 拡張機能です。データはすべて自分のマシン内に留まります。</p>
+            <dl class="work-facts">
+              <div><dt>課題</dt><dd>多くのコーディング時間トラッカーはアカウント登録を求め、データを外部に送ります。監視なしで自分の傾向を知りたい開発者向けです。</dd></div>
+              <div><dt>開発した内容</dt><dd>拡張機能全体：活動記録、ダッシュボード、ヒートマップ、週次インサイト、共有カード、JSON エクスポート、Marketplace でのパッケージング。実行時依存もネットワーク通信もありません。</dd></div>
+            </dl>
             <p class="work-stack">TypeScript · VS Code API</p>
-            <p class="work-status"><span class="status-tag status-tag--live">34インストール · v7.2.0</span><span class="status-note">VS Code Marketplace、2026年12月10日確認。インストール数であり、アクティブユーザー数ではありません</span></p>
+            <dl class="work-metrics">
+              <div><dt>インストール数</dt><dd>35</dd></div>
+              <div><dt>バージョン</dt><dd>7.2.0</dd></div>
+            </dl>
+            <p class="work-checked">2026年12月18日、VS Code Marketplace で確認 · インストール数はアクティブユーザー数ではありません。</p>
+            <p class="work-status"><span class="status-tags"><span class="status-tag status-tag--live">Marketplace で公開中</span><span class="status-tag">オープンソース</span></span></p>
             <div class="work-links">
               <a href="/ja/projects/devpulse/">ケーススタディ →</a>
               <a href="https://marketplace.visualstudio.com/items?itemName=bistadev.devpulse-code" target="_blank" rel="noopener noreferrer">Marketplace ↗</a>
@@ -215,9 +237,18 @@
           <div class="work-body">
             <h3 class="work-title">ForgeFix</h3>
             <p class="work-role">デザイン · 開発 · 維持管理</p>
-            <p class="work-desc">オープンソースプロジェクトの状態を診断し、セットアップを支援し、安全に修復するための Python 製 CLI ツールです。決定的な0〜100点のスコアで状態を示し、同じスキャナーをCLI、HTTP API、CIゲートで共用しています。PyPI で公開しています。</p>
+            <p class="work-desc">オープンソースリポジトリがコントリビューターを受け入れられる状態かを0〜100点で診断し、見つかった不足を安全に修復する Python 製 CLI ツールです。</p>
+            <dl class="work-facts">
+              <div><dt>課題</dt><dd>クローン直後のリポジトリは探し物の連続です。ロックファイルも CI もセキュリティポリシーも、ワンコマンドのセットアップもありません。</dd></div>
+              <div><dt>開発した内容</dt><dd>固定の重みを持つ13の決定的ルール、既存ファイルを上書きしない安全な自動修復、プラグイン機構、HTTP API、同じスキャナーを共有する CI ゲート。固定スコアのフィクスチャとカバレッジ85%のゲートでテストしています。</dd></div>
+            </dl>
             <p class="work-stack">Python · Typer · Rich · FastAPI · PyYAML</p>
-            <p class="work-status"><span class="status-tag status-tag--live">PyPI v0.3.0 · ダウンロード2,100回以上</span><span class="status-note">pepy.tech の累計、2026年12月10日確認。ダウンロード数であり、ユーザー数ではありません</span></p>
+            <dl class="work-metrics">
+              <div><dt>ダウンロード数</dt><dd>2,269</dd></div>
+              <div><dt>PyPI バージョン</dt><dd>0.3.0</dd></div>
+            </dl>
+            <p class="work-checked">2026年12月18日、pepy.tech と PyPI で確認 · ダウンロード数には CI やミラーも含まれ、ユーザー数ではありません。</p>
+            <p class="work-status"><span class="status-tags"><span class="status-tag">オープンソース</span><span class="status-tag">PyPI で公開中</span></span></p>
             <div class="work-links">
               <a href="/ja/projects/forgefix/">ケーススタディ →</a>
               <a href="https://pypi.org/project/forgefix/" target="_blank" rel="noopener noreferrer">PyPI ↗</a>
@@ -234,9 +265,14 @@
           <div class="work-body">
             <h3 class="work-title">Move Out Japan</h3>
             <p class="work-role">デザイン · 開発 · 運用</p>
-            <p class="work-desc">日本での転居や日常の手続きに役立つ、出典に基づいた英語のガイドを公開するWebサイトです。引っ越しや家具の処分に関するサポート案内も掲載し、依存ライブラリのない回帰テストも整備しています。</p>
+            <p class="work-desc">日本を離れる外国人が、処分・敷金・退去手続きを理解できるように英語で案内し、適切な既存サービス事業者につなぐ、個人運営のサイトです。</p>
+            <dl class="work-facts">
+              <div><dt>課題</dt><dd>日本での退去は、家電リサイクル、敷金の精算、ライフラインの解約、立ち会いなど、外国語では分かりにくいルールばかりです。</dd></div>
+              <div><dt>開発した内容</dt><dd>出典に基づくガイド、検索できる記事一覧、サービスと料金のページ、入力検証付きの見積もり依頼の流れ。作業は既存の事業者に紹介する形で、許認可を持つ収集会社を自分が運営するものではありません。</dd></div>
+            </dl>
             <p class="work-stack">HTML · CSS · Vanilla JavaScript · Cloudflare Pages</p>
-            <p class="work-status work-status--inline"><span class="status-tag status-tag--live">公開中</span><span class="status-note">Google検索で表示されています（過去3か月、2026年12月オーナー報告：クリック11回・表示約1.5K回。検索上の指標であり、訪問者数ではありません）</span></p>
+            <p class="work-checked">Google 検索（2026年9月17日〜12月16日）：クリック13回 · 表示1.65K回 · CTR 0.8% · 平均掲載順位13.3。表示回数は Google 検索結果に表示された回数、クリックはそこからの訪問を表します。訪問者数ではありません。</p>
+            <p class="work-status"><span class="status-tags"><span class="status-tag status-tag--live">公開中</span></span></p>
             <div class="work-links">
               <a href="/ja/projects/move-out-japan/">ケーススタディ →</a>
               <a href="https://moveoutjapan.pages.dev/" target="_blank" rel="noopener noreferrer">公開サイト ↗</a>
@@ -261,7 +297,7 @@
         <div class="about-grid">
           <p class="about-lead">日本で学ぶ留学生として、実際に使われるソフトウェアを作り、運用しながら学んできました。</p>
           <div class="about-body">
-            <p>私はネパール出身のディネシュ・ビスタです。日本の麻生情報ビジネス専門学校で国際ITエンジニア科を学んでおり、2028年3月に卒業見込みです。</p>
+            <p>私はネパール出身のディネシュ・ビスタです。日本の麻生情報ビジネス専門学校で国際ITエンジニア科を学んでおり、2028年3月に卒業見込みです。バックエンドとWeb開発に特に興味があります。</p>
             <p>これまで、個人でソフトウェアの企画から開発、公開、運用までを行ってきました。初期のコミュニティに使われているオープンソースのフィードバックプラットフォーム、開発中の文化交流プラットフォーム、VS Code Marketplace で公開している拡張機能、PyPI で公開している Python 製CLIなどです。こうした経験を通じて、フロントエンド、バックエンド、データベース、テストまで、幅広い実践的なスキルを身につけてきました。</p>
             <p>学業と並行して、日本のコンビニエンスストアでアルバイトもしています。日本の職場で働く経験は、コミュニケーションの取り方や責任感、チームでの働き方を育んでくれました。卒業後は日本の企業でジュニアソフトウェアエンジニアとして働くことを目指し、これからもITプロフェッショナルとして成長していきたいと考えています。</p>
           </div>
@@ -309,7 +345,7 @@
             <dd>Pytest · Playwright · Selenium（基礎）</dd>
           </div>
         </dl>
-        <p class="footnote" style="margin-top:20px">中心的な技術はいずれも上記の制作実績で実際に使用しています。（基礎）と表示した項目は、学習中の基礎的な内容を表します。</p>
+        <p class="footnote" style="margin-top:20px">実践的なプロジェクト経験：上記のうち（基礎）と表示した項目以外。（基礎）は、授業や独学での基礎的な内容を表し、実務での検証はまだです。</p>
       </div>
     </section>
 
