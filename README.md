@@ -6,7 +6,7 @@ Live site: https://dineshbista.com.np
 
 ## About this repository
 
-Static HTML, CSS, and vanilla JavaScript — no build step, no dependencies. GitHub Pages serves the site from the repository root (`CNAME`: `dineshbista.com.np`).
+Static HTML, CSS, and vanilla JavaScript — no build step, no dependencies. GitHub Pages hosts the site from the repository root (`CNAME`: `dineshbista.com.np`).
 
 - English: `/`
 - Japanese: `/ja/`
